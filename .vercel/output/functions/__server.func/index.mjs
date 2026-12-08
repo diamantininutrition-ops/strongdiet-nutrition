@@ -12,7 +12,8 @@ var install_page_default = "<!DOCTYPE html>\n<html lang=\"en\" class=\"device-de
 //#endregion
 //#region \0virtual:grok-og-identity
 var grokOgIdentity = { "site": {
-	"title": "Strong Diet",
+	"title": "Nutrition du sport | STRONGDIET",
+	"description": "La nutrition du sportif pensée pour le haut niveau. Analyse, individualisation et accompagnement. Valentin DIAMANTINI, Nutritionniste du sport.",
 	"card": "custom",
 	"image": "/og.jpg",
 	"banner": "/x-banner.jpg"
@@ -312,7 +313,7 @@ function injectGrokPwaHead(html, ctx = {}) {
 	let next = stripShareMetaTags(html);
 	if (!readGrokExtensionsEnabled()) next = stripGrokExtensionsScript(next);
 	const missing = grokPwaHeadTags(appName).filter(([key]) => {
-		if (key === "manifest") return !next.includes("href=\"/__grok/manifest.webmanifest\"");
+		if (key === "manifest") return false;
 		if (key === "apple-touch-icon") return !next.includes("href=\"/__grok/icon-180.png\"");
 		return !next.includes(`name="${key}"`);
 	}).map(([, tag]) => tag);

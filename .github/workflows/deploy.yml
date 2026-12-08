@@ -36,6 +36,7 @@ jobs:
         run: npx vite build
         env:
           VITE_PUBLIC_HOSTNAME: www.strongdiet-nutrition.com
+          VITE_GROK_EXTENSIONS: "0"
 
       - name: SPA fallback
         run: cp .vercel/output/static/index.html .vercel/output/static/404.html
