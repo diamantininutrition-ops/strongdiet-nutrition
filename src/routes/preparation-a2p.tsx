@@ -22,6 +22,29 @@ export const Route = createFileRoute("/preparation-a2p")({
 const field =
   "mt-2 w-full rounded-md border border-white/35 bg-transparent px-3 py-3 text-base text-fg outline-none placeholder:text-white/35 focus-visible:border-[#e10600]";
 
+function deroulerVers(id: string) {
+  const cible = document.getElementById(id);
+  if (!cible) return;
+  const marge = 88;
+  const arrivee = cible.getBoundingClientRect().top + window.scrollY - marge;
+  const depart = window.scrollY;
+  const distance = arrivee - depart;
+  const reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduit || Math.abs(distance) < 8) {
+    window.scrollTo(0, arrivee);
+    return;
+  }
+  const duree = Math.min(1600, Math.max(900, Math.abs(distance) * 0.28));
+  const debut = performance.now();
+  const ease = (t: number) => (t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2);
+  const pas = (now: number) => {
+    const p = Math.min(1, (now - debut) / duree);
+    window.scrollTo(0, depart + distance * ease(p));
+    if (p < 1) requestAnimationFrame(pas);
+  };
+  requestAnimationFrame(pas);
+}
+
 export function PreparationPage() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [error, setError] = useState("");
@@ -134,6 +157,20 @@ export function PreparationPage() {
             </div>
           </header>
 
+          <div className="cta-chevauche">
+            <a
+              href="#formulaire-a2p"
+              onClick={(event) => {
+                const form = document.getElementById("formulaire-a2p");
+                if (!form) return;
+                event.preventDefault();
+                deroulerVers("formulaire-a2p");
+              }}
+            >
+              Je commence mon accompagnement
+            </a>
+          </div>
+
           {/* 02_A2P_Promesse.png */}
           <section className="promesse">
             <h2 className="filet">
@@ -152,6 +189,27 @@ export function PreparationPage() {
               <strong>chaque phase de ta préparation est anticipée, planifiée et ajustée</strong> pour
               exploiter pleinement ton potentiel physique et inscrire ta progression dans la durée.
             </p>
+            <span className="filet-promesse" aria-hidden="true" />
+            <ul className="piliers-a2p">
+              <li>
+                <span className="num">1</span>
+                Programmation
+                <br />
+                méthodique
+              </li>
+              <li>
+                <span className="num">2</span>
+                Accompagnement
+                <br />
+                renforcé
+              </li>
+              <li className="or">
+                <span className="num">3</span>
+                Sécurisation des
+                <br />
+                performances
+              </li>
+            </ul>
           </section>
 
           {/* 03_A2P_Programmation.png */}
@@ -322,7 +380,7 @@ export function PreparationPage() {
           </section>
 
           {/* 08_A2P_Contact.png */}
-          <section className="contact">
+          <section className="contact" id="contact-a2p">
             <div>
               <h2 className="filet">
                 Jusqu’où veux-tu <span className="rouge">aller&nbsp;?</span>
@@ -334,8 +392,10 @@ export function PreparationPage() {
                 Parle-moi de ton projet sportif, de tes objectifs et de ce que tu souhaites accomplir.
                 Construisons ensemble la stratégie nutritionnelle qui te permettra de les atteindre.
               </p>
+              <span className="filet-contact" aria-hidden="true" />
+              <img className="logo-contact" src="/logo-a2p.png" alt="StrongDiet" />
             </div>
-            <div className="a2p-form">
+            <div className="a2p-form" id="formulaire-a2p">
               <div className="rounded-2xl border border-white/25 p-4 sm:p-7">
                 {status === "sent" ? (
                   <p className="py-16 text-center font-display text-2xl font-semibold leading-snug" role="status">

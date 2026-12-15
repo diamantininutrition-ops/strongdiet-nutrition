@@ -128,6 +128,40 @@
   }
 }
 
+.sd-a2p .cta-chevauche {
+  position: relative;
+  z-index: 4;
+  height: 0;
+}
+
+.sd-a2p .cta-chevauche a {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -50%);
+  display: block;
+  max-width: calc(100% - 2rem);
+  background: #c9a227;
+  color: #fff;
+  font-family: "Inter Tight", Inter, Arial, sans-serif;
+  font-weight: 700;
+  font-size: clamp(0.98rem, 3.6vw, 1.2rem);
+  line-height: 1.25;
+  letter-spacing: -0.046em;
+  text-align: center;
+  text-decoration: none;
+  padding: 0.95rem 1.35rem;
+  border-radius: 999px;
+}
+
+@media (min-width: 821px) {
+  .sd-a2p .cta-chevauche a {
+    white-space: nowrap;
+    font-size: clamp(1.7rem, 2.15vw, 2.35rem);
+    padding: 1.6rem 3.4rem;
+  }
+}
+
 .sd-a2p h1 {
   font-size: clamp(1.45rem, 6.9vw, 7.25rem);
   max-width: 13em;
@@ -171,6 +205,10 @@
   margin: clamp(1.4rem, 3vw, 3rem) auto;
 }
 
+.sd-a2p .promesse {
+  padding-top: calc(var(--espace) + 1.2rem);
+}
+
 .sd-a2p :is(.promesse, .centre) p {
   max-width: 64ch;
   margin-inline: auto;
@@ -178,7 +216,7 @@
 
 @media (min-width: 821px) {
   .sd-a2p .promesse {
-    padding-top: clamp(2.1rem, 4.4vw, 5rem);
+    padding-top: clamp(4.15rem, 6.1vw, 7.35rem);
     padding-bottom: clamp(2.1rem, 4.4vw, 5rem);
   }
 
@@ -193,6 +231,70 @@
     font-size: clamp(1.18rem, 1.5vw, 1.55rem);
     line-height: 1.42;
     text-align: left;
+  }
+}
+
+.sd-a2p .filet-promesse {
+  display: block;
+  background: var(--rouge);
+  width: clamp(3.75rem, 8vw, 8rem);
+  height: 4px;
+  margin: clamp(1.4rem, 3vw, 3rem) auto calc(clamp(1.4rem, 3vw, 3rem) + 0.9rem);
+}
+
+.sd-a2p .piliers-a2p {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+  width: min(100%, 28rem);
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.sd-a2p .piliers-a2p li {
+  background: var(--rouge);
+  color: #fff;
+  clip-path: polygon(7% 0, 100% 0, 93% 100%, 0 100%);
+  padding: 1.15rem 14% 1.3rem;
+  text-align: center;
+  font-family: "Inter Tight", Inter, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.55rem;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.sd-a2p .piliers-a2p .num {
+  display: block;
+  font-size: 3.17rem;
+  line-height: 0.85;
+  margin-bottom: 0.08em;
+}
+
+.sd-a2p .piliers-a2p .or {
+  background: #c9a227;
+}
+
+@media (min-width: 821px) {
+  .sd-a2p .filet-promesse {
+    margin: clamp(0.85rem, 1.6vw, 1.65rem) auto calc(clamp(0.85rem, 1.6vw, 1.65rem) + 1.15rem);
+  }
+
+  .sd-a2p .piliers-a2p {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.7rem;
+    width: min(100%, 64rem);
+  }
+
+  .sd-a2p .piliers-a2p li {
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+    padding: 1.25rem 8% 1.4rem;
+    font-size: clamp(1.72rem, 2.05vw, 2.4rem);
+  }
+
+  .sd-a2p .piliers-a2p .num {
+    font-size: clamp(2.82rem, 3.41vw, 4rem);
   }
 }
 
@@ -402,6 +504,7 @@
 
 .sd-a2p .contact {
   text-align: left;
+  scroll-margin-top: 5.5rem;
 }
 
 .sd-a2p .contact:has(> :nth-child(2)) {
@@ -423,6 +526,21 @@
   margin-left: 0;
 }
 
+.sd-a2p .filet-contact {
+  display: block;
+  background: var(--rouge);
+  width: clamp(3.75rem, 8vw, 8rem);
+  height: 4px;
+  margin: clamp(1.4rem, 3vw, 3rem) 0;
+}
+
+.sd-a2p .logo-contact {
+  display: block;
+  width: min(21.5rem, 74%);
+  height: auto;
+  margin-inline: auto;
+}
+
 @media (min-width: 821px) {
   .sd-a2p .acquis > .phrase {
     width: min(calc(100% - 2 * var(--marge)), 90rem);
@@ -441,6 +559,7 @@
   font-size: 1rem;
   letter-spacing: normal;
   line-height: 1.5;
+  scroll-margin-top: 5.5rem;
 }
 
 .sd-a2p .a2p-form :is(h1, h2, h3, h4, p, ul) {
