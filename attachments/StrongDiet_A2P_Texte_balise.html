@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Préparation nutritionnelle A2P | StrongDiet</title>
+  <!-- La feuille de style sert à lire le contenu balisé hors du site.
+       Les huit maquettes PNG définissent la présentation sur ordinateur. -->
+  <style>
+    body { margin: 0 }
+    .sd-a2p { --rouge:#e10600; --espace:clamp(2.8rem,6.6vw,7.5rem); --marge:clamp(1.25rem,7vw,10rem);
+      color:#000; background:#fff; font:400 clamp(1.05rem,1.42vw,1.38rem)/1.53 Inter,Arial,sans-serif; letter-spacing:-.018em }
+    .sd-a2p * { box-sizing:border-box; min-width:0 }
+    .sd-a2p :is(h1,h2,h3,h4,p,ul) { margin:0; padding:0 }
+    .sd-a2p :is(h1,h2,h3,h4,.phrase,.slogan,.citation,.conclusion,.reponse) { font-weight:700; line-height:1.1; letter-spacing:-.046em; text-wrap:balance }
+    .sd-a2p :is(p,li) { text-wrap:pretty }
+    .sd-a2p p+p { margin-top:1.1em }
+    .sd-a2p :is(.rouge,.slogan,.reponse,h4 .numero) { color:var(--rouge) }
+    .sd-a2p :is(.accroche,.promesse,.contact) { padding:var(--espace) var(--marge); text-align:center }
+    .sd-a2p :is(.accroche,.contact,.processus>h2) { color:white; background:#000 }
+    .sd-a2p .accroche { padding-block:clamp(5rem,12vw,14rem) }
+    .sd-a2p h1 { font-size:clamp(1.45rem,6.9vw,7.25rem); max-width:13em; margin:auto; line-height:1.01 }
+    .sd-a2p .slogan { font-size:clamp(1.42rem,3.2vw,3.5rem); margin:1.25em auto 0 }
+    .sd-a2p .baseline { font-size:1.18em; margin-top:.85em }
+    .sd-a2p h2 { font-size:clamp(1.98rem,4.52vw,5rem) }
+    .sd-a2p .promesse h2 { max-width:16em; margin-inline:auto }
+    .sd-a2p .filet::after,.sd-a2p .conclusion::before { content:""; display:block; background:var(--rouge); width:clamp(3.75rem,8vw,8rem); height:4px; margin:clamp(1.4rem,3vw,3rem) auto }
+    .sd-a2p :is(.promesse,.centre) p { max-width:64ch; margin-inline:auto }
+    .sd-a2p .processus>h2 { text-align:center; font-size:clamp(1.8rem,3.75vw,4.15rem); padding:var(--espace) var(--marge) .2em }
+    .sd-a2p .processus>h2 .rouge::before { content:""; display:block }
+    .sd-a2p .phase { padding-bottom:var(--espace) }
+    .sd-a2p h3 { background:var(--rouge); color:#fff; width: min(78%,78rem); margin:0 auto 1.3em; padding:.75em .55em;
+      display:flex; justify-content:center; align-items:center; font-size:clamp(1.35rem,3.12vw,3.5rem); position:relative }
+    .sd-a2p .phase::before { content:""; display:block; height:clamp(5rem,8vw,8.75rem); margin-bottom:clamp(-4.375rem,-4vw,-2.5rem); background:#000 }
+    .sd-a2p h3 .numero { border-right:1px solid #fff9; padding-right:.8em; margin-right:.8em }
+    .sd-a2p :is(.centre,.etapes,.colonnes,.conclusion,.phase>.phrase,.acquis>.phrase) { width:min(calc(100% - 2 * var(--marge)),86rem); margin-inline:auto }
+    .sd-a2p :is(.centre,.phrase,.conclusion) { text-align:center }
+    .sd-a2p .phrase { font-size:clamp(1.42rem,2.85vw,3.05rem); max-width:29em }
+    .sd-a2p .etapes { margin-top:calc(.68 * var(--espace)) }
+    .sd-a2p .etapes section { display:grid; grid-template-columns:42fr 55fr; align-items:center; gap:3%; padding-block:1.4em }
+    .sd-a2p .etapes section+section { border-top:1px solid #ddd }
+    .sd-a2p h4 { font-size:1.25em; line-height:1.24 }
+    .sd-a2p h4 .numero { font-size:1.24em; margin-right:.3em; white-space:nowrap }
+    .sd-a2p .conclusion { font-size:1.43em; max-width:43em }
+    .sd-a2p .colonnes { display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,4vw,4rem); align-items:center }
+    .sd-a2p .accompagnement .colonnes { grid-template-columns:55fr 45fr }
+    .sd-a2p .colonnes>div:last-child { padding-left:clamp(2rem,4vw,4rem); border-left:2px solid var(--rouge) }
+    .sd-a2p .questions span { display:block }
+    .sd-a2p .questions,.sd-a2p .intention { font-weight:700 }
+    .sd-a2p .citation,.sd-a2p .reponse { font-size:clamp(1.65rem,2.7vw,3rem) }
+    .sd-a2p .principe+.citation { margin-top:.63em }
+    .sd-a2p .acquis { margin-top:var(--espace) }
+    .sd-a2p .acquis ul { list-style:none }
+    .sd-a2p .acquis li { position:relative; padding-left:1.85em }
+    .sd-a2p .acquis li+li { margin-top:1em }
+    .sd-a2p .acquis li::before { content:""; position:absolute; left:.06em; top:.33em; width:.81em; height:.41em; border-left:.16em solid var(--rouge); border-bottom:.16em solid var(--rouge); transform:rotate(-45deg) }
+    .sd-a2p .contact { text-align:left }
+    .sd-a2p .contact:has(> :nth-child(2)) { display:grid; grid-template-columns:1fr 1fr; gap:6%; align-items:center }
+    .sd-a2p .contact>div:first-child { max-width:42rem }
+    .sd-a2p .contact h2 { font-size:clamp(2.4rem,5.6vw,6rem) }
+    .sd-a2p .contact h2::after { margin-left:0 }
+    .sd-a2p .intention { font-size:1.38em; line-height:1.23 }
+    @media (max-width: 820px) {
+      .sd-a2p :is(.etapes section,.colonnes,.accompagnement .colonnes),.sd-a2p .contact:has(> :nth-child(2)) { grid-template-columns:1fr; gap:1.25rem }
+      .sd-a2p .etapes section { gap:.7em }
+      .sd-a2p h3 { width:92%; justify-content:flex-start; font-size:clamp(1.15rem,4.5vw,1.85rem) }
+      .sd-a2p h3 .numero { margin-right:.52em; padding-right:.52em }
+      .sd-a2p .colonnes>div:last-child { padding:1.4rem 0 0; border-top:2px solid var(--rouge); border-left:0 }
+      .sd-a2p .centre p:not(.phrase),.sd-a2p .promesse p { text-align:left }
+      .sd-a2p .baseline { font-size:1.04em }
+    }
+  </style>
+</head>
+<body>
+<article class="sd-a2p" lang="fr">
+  <!-- 01_A2P_Accroche.png -->
+  <header class="accroche">
+    <h1>PRÉPARATION NUTRITIONNELLE <span class="rouge">A2P</span></h1>
+    <p class="slogan"><strong>La nutrition du haut niveau, accessible à tous.</strong></p>
+    <p class="baseline">Pour que tes performances soient à la hauteur de ton engagement.</p>
+  </header>
+
+  <!-- 02_A2P_Promesse.png -->
+  <section class="promesse">
+    <h2 class="filet">Un plan nutritionnel <span class="rouge">sur mesure</span>, conçu pour <span class="rouge">performer</span>.</h2>
+    <p>Chaque sportif a ses ambitions, ses exigences et ses propres capacités d’adaptation. La préparation nutritionnelle A2P intègre toute la précision et l’exigence du haut niveau dans une programmation entièrement personnalisée. De tes premiers entraînements jusqu’à tes échéances les plus importantes, <strong>chaque phase de ta préparation est anticipée, planifiée et ajustée</strong> pour exploiter pleinement ton potentiel physique et inscrire ta progression dans la durée.</p>
+  </section>
+
+  <!-- 03_A2P_Programmation.png -->
+  <section class="processus">
+    <h2 class="filet">Comment se construit ta <span class="rouge">préparation nutritionnelle</span>&nbsp;?</h2>
+    <section class="phase programmation">
+      <h3><span class="numero">01.</span> Programmation méthodique</h3>
+      <div class="centre">
+        <p class="phrase filet"><strong>Tes ambitions définissent la direction. Ta stratégie détermine comment y parvenir.</strong></p>
+        <p>Atteindre un objectif commence par une vision précise de ce que tu souhaites accomplir. Ensemble, nous identifions tes aspirations à court, moyen et long terme pour construire une préparation nutritionnelle cohérente avec tes ambitions sportives.</p>
+        <p>Tu bénéficies d’une vision claire des étapes à franchir, des priorités à travailler et des échéances à préparer.</p>
+      </div>
+
+      <!-- 04_A2P_Quatre_etapes.png -->
+      <div class="etapes">
+        <section>
+          <h4><span class="numero">01 —</span> Premier contact</h4>
+          <p>Renseigne le formulaire en bas de page pour me permettre de découvrir ta discipline, ton profil et tes premiers objectifs en tête.</p>
+        </section>
+        <section>
+          <h4><span class="numero">02 —</span> Définissons tes ambitions</h4>
+          <p>Lors d’un premier échange téléphonique ou en visioconférence, nous approfondissons ton projet sportif, tes contraintes et tes perspectives de progression. Tu reçois ensuite un récapitulatif afin de valider ensemble les objectifs de ta préparation.</p>
+        </section>
+        <section>
+          <h4><span class="numero">03 —</span> Validation du programme</h4>
+          <p>À partir de nos échanges, je te propose une préparation nutritionnelle entièrement personnalisée, accompagnée d’un devis détaillant les étapes et les moyens nécessaires à la réalisation de tes objectifs.</p>
+        </section>
+        <section>
+          <h4><span class="numero">04 —</span> Planification de ta progression</h4>
+          <p>Une fois ton devis validé, ta préparation est programmée avec précision. Consultations, phases de travail, objectifs intermédiaires et échéances sportives s’organisent autour d’une stratégie commune.</p>
+        </section>
+      </div>
+      <p class="conclusion"><strong>Dès le départ, tu sais où tu vas, comment y parvenir et à quel moment chaque étape doit être franchie.</strong></p>
+    </section>
+
+    <!-- 05_A2P_Accompagnement.png -->
+    <section class="phase accompagnement">
+      <h3><span class="numero">02.</span> Accompagnement renforcé</h3>
+      <p class="phrase filet"><strong>Ta préparation évolue. Ta stratégie nutritionnelle aussi.</strong></p>
+      <div class="colonnes">
+        <div>
+          <p>Une augmentation de ta charge d’entraînement, une récupération insuffisante, une évolution inattendue de ton poids ou une contrainte professionnelle peuvent modifier les conditions de ta progression.</p>
+          <p>C’est précisément dans ces situations que l’accompagnement prend toute sa valeur.</p>
+          <p>En complément des consultations programmées, tu bénéficies d’un <strong>suivi continu et réactif</strong>, avec la possibilité d’échanger directement avec moi par WhatsApp, par message écrit, vocal ou, lorsque la situation le nécessite, par téléphone.</p>
+          <p>Chaque difficulté rencontrée est analysée pour identifier une solution adaptée à ton fonctionnement et à tes contraintes. Chaque ajustement est ensuite évalué pour en mesurer l’efficacité et affiner progressivement ta stratégie.</p>
+        </div>
+        <div>
+          <p class="principe"><strong>Le principe est simple.</strong></p>
+          <p class="citation"><strong>Apporter des solutions et <span class="rouge">toujours avancer.</span></strong></p>
+          <p>Adapter ce qui doit l’être, renforcer ce qui fonctionne et anticiper ce qui pourrait freiner ta progression.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06_A2P_Securisation.png -->
+    <section class="phase securisation">
+      <h3><span class="numero">03.</span> Sécurisation des performances</h3>
+      <p class="phrase filet"><strong>Le jour où chaque détail compte, tu sais déjà ce qui fonctionne pour toi.</strong></p>
+      <div class="colonnes">
+        <div>
+          <p>Imagine que ton échéance soit décalée de plusieurs heures. Que les conditions climatiques de ta compétition changent. Que l’organisation de ton déplacement bouleverse tes habitudes alimentaires.</p>
+          <p class="questions"><span>Comment adaptes-tu tes apports&nbsp;?</span> <span>Ton hydratation&nbsp;?</span> <span>Le timing de tes repas&nbsp;?</span> <span>Ta dernière collation avant l’effort&nbsp;?</span></p>
+        </div>
+        <div>
+          <p class="reponse"><strong>Ces réponses, tu les as déjà préparées.</strong></p>
+          <p>Tout au long de ton accompagnement, tes stratégies nutritionnelles sont élaborées, expérimentées et affinées en conditions réelles. Nous anticipons les différents scénarios propres à ta discipline pour que tu disposes de solutions précises, y compris lorsque les conditions évoluent.</p>
+        </div>
+      </div>
+
+      <!-- 07_A2P_Acquis.png -->
+      <div class="acquis">
+        <p class="phrase filet">À l’issue de ta préparation, tu disposes de bien plus qu’un plan nutritionnel.</p>
+        <div class="colonnes">
+          <ul role="list">
+            <li>Une stratégie nutritionnelle entièrement individualisée.</li>
+            <li>Des protocoles spécifiques éprouvés à l’entraînement.</li>
+            <li>Des solutions adaptées aux imprévus de ta pratique sportive.</li>
+            <li>Une compréhension approfondie de ton propre fonctionnement.</li>
+            <li>Les connaissances nécessaires pour adapter ta nutrition en autonomie.</li>
+          </ul>
+          <div>
+            <p class="citation"><strong>Ce que tu construis aujourd’hui pour une échéance devient <span class="rouge">un acquis pour toutes les suivantes.</span></strong></p>
+            <p>C’est toute la valeur de la préparation nutritionnelle A2P.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- 08_A2P_Contact.png -->
+  <section class="contact">
+    <div>
+      <h2 class="filet">Jusqu’où veux-tu <span class="rouge">aller&nbsp;?</span></h2>
+      <p class="intention">Tes ambitions méritent une préparation à la hauteur de tes exigences.</p>
+      <p>Parle-moi de ton projet sportif, de tes objectifs et de ce que tu souhaites accomplir. Construisons ensemble la stratégie nutritionnelle qui te permettra de les atteindre.</p>
+    </div>
+    <!-- Conserver ici le formulaire A2P fonctionnel déjà présent sur la page. -->
+  </section>
+</article>
+</body>
+</html>
