@@ -1,6 +1,6 @@
 import { S as require_jsx_runtime, b as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { n as SiteHeader, r as SiteFooter } from "./router-DhINxrDE.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/mentions-legales-CforwBA4.js
+import { n as SiteHeader, r as SiteFooter } from "./router-F_8PuWR3.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/mentions-legales-D4HjUeAh.js
 var import_jsx_runtime = require_jsx_runtime();
 function MentionsPage() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -34,7 +34,14 @@ function MentionsPage() {
 										href: "tel:+33782593110",
 										children: "07 82 59 31 10"
 									}),
-									". E-mail : [E-mail : diamantini.nutrition@gmail.com, À confirmer par Valentin]. RNE 894 443 696. SIREN 894 443 696. SIRET (siège) 894 443 696 00022. APE 86.90F. Profession libérale non inscrite au RCS ni au RM."
+									". E-mail :",
+									" ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+										className: "underline underline-offset-4",
+										href: "mailto:diamantini.nutrition@gmail.com",
+										children: "diamantini.nutrition@gmail.com"
+									}),
+									". RNE 894 443 696. SIREN 894 443 696. SIRET (siège) 894 443 696 00022. APE 86.90F. Profession libérale non inscrite au RCS ni au RM."
 								]
 							})] }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
@@ -71,13 +78,6 @@ function MentionsPage() {
 							})] }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 								className: "font-display text-xl font-semibold tracking-tight",
-								children: "Assurance RC Pro"
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-								className: "mt-3",
-								children: "[RC Pro MACSF : À confirmer par Valentin si elle doit être citée]"
-							})] }),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-								className: "font-display text-xl font-semibold tracking-tight",
 								children: "Propriété intellectuelle"
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 								className: "mt-3",
@@ -102,7 +102,7 @@ function MentionsPage() {
 								children: "Règlement des litiges"
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 								className: "mt-3",
-								children: "En cas de litige, vous pouvez contacter l'éditeur par e-mail ou au 07 82 59 31 10. [Médiateur de la consommation pour la Préparation A2P : À confirmer par Valentin]"
+								children: "En cas de litige, vous pouvez contacter l'éditeur par e-mail ou au 07 82 59 31 10."
 							})] }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 								className: "font-display text-xl font-semibold tracking-tight",

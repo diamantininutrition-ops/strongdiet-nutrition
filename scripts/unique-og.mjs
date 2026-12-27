@@ -1,4 +1,6 @@
 // @ts-nocheck
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 /**
  * The platform head injector strips og:title, og:description and og:url, then
  * writes one site-wide title. This restores the page title, meta description
@@ -60,12 +62,26 @@ function setMeta(html, attr, key, content) {
   return stripped;
 }
 
+function stripBuildChrome(html) {
+  let next = html.replace(
+    /<link\b[^>]*\bhref\s*=\s*["']\/__grok\/manifest\.webmanifest["'][^>]*>/gi,
+    "",
+  );
+  if (String(process.env.VITE_GROK_EXTENSIONS ?? "") === "0") {
+    next = next.replace(
+      /<script\b[^>]*\bsrc\s*=\s*["'][^"']*grok-app-builder\/extensions\.js[^"']*["'][^>]*>\s*<\/script>/gi,
+      "",
+    );
+  }
+  return next;
+}
+
 export function applyUniqueOg(html) {
   if (typeof html !== "string" || !/<\/head>/i.test(html)) return html;
   const title = readTitle(html);
   const description = readMetaContent(html, "name", "description");
   const url = readCanonical(html);
-  let next = html;
+  let next = stripBuildChrome(html);
   if (title) next = setMeta(next, "property", "og:title", title);
   if (description) next = setMeta(next, "property", "og:description", description);
   if (url) next = setMeta(next, "property", "og:url", url);
@@ -120,14 +136,31 @@ function attach(middlewares) {
   });
 }
 
+function serveLlms(middlewares) {
+  middlewares.use((req, res, next) => {
+    const pathOnly = String(req.url ?? "").split("?")[0];
+    if (pathOnly !== "/llms.txt" && pathOnly !== "/llms-full.txt") {
+      next();
+      return;
+    }
+    const body = readFileSync(join(process.cwd(), "public", pathOnly.slice(1)));
+    res.statusCode = 200;
+    res.setHeader("Content-Type", "text/plain; charset=utf-8");
+    res.setHeader("Content-Length", String(body.length));
+    res.end(body);
+  });
+}
+
 export function uniqueOgPlugin() {
   return {
     name: "strongdiet-unique-og",
     configureServer(server) {
+      serveLlms(server.middlewares);
       attach(server.middlewares);
     },
     configurePreviewServer(server) {
       return () => {
+        serveLlms(server.middlewares);
         attach(server.middlewares);
       };
     },

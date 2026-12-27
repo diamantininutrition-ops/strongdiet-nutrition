@@ -184,9 +184,7 @@ export function renderWebManifest(hostHeader) {
 
 export function grokPwaHeadTags(appName = DEFAULT_APP_NAME) {
   return [
-    // Standalone display comes from the manifest ("display": "standalone");
-    // the legacy *-web-app-capable metas it replaces are deliberately absent.
-    ["manifest", '<link rel="manifest" href="/__grok/manifest.webmanifest">'],
+    // No web manifest link: /__grok/manifest.webmanifest is a 404 on this site.
     ["apple-touch-icon", '<link rel="apple-touch-icon" href="/__grok/icon-180.png">'],
     [
       "apple-mobile-web-app-title",
@@ -435,6 +433,13 @@ export function normalizeHeadContext(ctx = {}) {
   };
 }
 
+function stripGrokManifestLink(html) {
+  return String(html).replace(
+    /<link\b[^>]*\bhref\s*=\s*["']\/__grok\/manifest\.webmanifest["'][^>]*>/gi,
+    "",
+  );
+}
+
 export function injectGrokPwaHead(html, ctx = {}) {
   if (typeof html !== "string") return html;
   const { site, projectId, creator, creatorId, host, cwd } = normalizeHeadContext(ctx);
@@ -445,7 +450,7 @@ export function injectGrokPwaHead(html, ctx = {}) {
     host,
     documentTitle,
   );
-  let next = stripShareMetaTags(html);
+  let next = stripGrokManifestLink(stripShareMetaTags(html));
   if (!readGrokExtensionsEnabled()) next = stripGrokExtensionsScript(next);
 
   const missing = grokPwaHeadTags(appName)

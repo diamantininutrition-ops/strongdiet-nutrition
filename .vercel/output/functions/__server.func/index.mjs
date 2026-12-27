@@ -44,12 +44,17 @@ function setMeta(html, attr, key, content) {
 	if (/<\/head>/i.test(stripped)) return stripped.replace(/<\/head>/i, `${tag}</head>`);
 	return stripped;
 }
+function stripBuildChrome(html) {
+	let next = html.replace(/<link\b[^>]*\bhref\s*=\s*["']\/__grok\/manifest\.webmanifest["'][^>]*>/gi, "");
+	if (String(process.env.VITE_GROK_EXTENSIONS ?? "") === "0") next = next.replace(/<script\b[^>]*\bsrc\s*=\s*["'][^"']*grok-app-builder\/extensions\.js[^"']*["'][^>]*>\s*<\/script>/gi, "");
+	return next;
+}
 function applyUniqueOg(html) {
 	if (typeof html !== "string" || !/<\/head>/i.test(html)) return html;
 	const title = readTitle(html);
 	const description = readMetaContent(html, "name", "description");
 	const url = readCanonical(html);
-	let next = html;
+	let next = stripBuildChrome(html);
 	if (title) next = setMeta(next, "property", "og:title", title);
 	if (description) next = setMeta(next, "property", "og:description", description);
 	if (url) next = setMeta(next, "property", "og:url", url);
@@ -210,7 +215,6 @@ function renderWebManifest(hostHeader) {
 }
 function grokPwaHeadTags(appName = DEFAULT_APP_NAME) {
 	return [
-		["manifest", "<link rel=\"manifest\" href=\"/__grok/manifest.webmanifest\">"],
 		["apple-touch-icon", "<link rel=\"apple-touch-icon\" href=\"/__grok/icon-180.png\">"],
 		["apple-mobile-web-app-title", `<meta name="apple-mobile-web-app-title" content="${escapeHtml(appName)}">`],
 		["apple-mobile-web-app-status-bar-style", "<meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black\">"],
@@ -377,12 +381,15 @@ function normalizeHeadContext(ctx = {}) {
 		site
 	};
 }
+function stripGrokManifestLink(html) {
+	return String(html).replace(/<link\b[^>]*\bhref\s*=\s*["']\/__grok\/manifest\.webmanifest["'][^>]*>/gi, "");
+}
 function injectGrokPwaHead(html, ctx = {}) {
 	if (typeof html !== "string") return html;
 	const { site, projectId, creator, creatorId, host, cwd } = normalizeHeadContext(ctx);
 	const documentTitle = titleFromDocument(html);
 	const appName = resolveOgTitle(site, ctx.appName ?? "Grok App", host, documentTitle);
-	let next = stripShareMetaTags(html);
+	let next = stripGrokManifestLink(stripShareMetaTags(html));
 	if (!readGrokExtensionsEnabled()) next = stripGrokExtensionsScript(next);
 	const missing = grokPwaHeadTags(appName).filter(([key]) => {
 		if (key === "manifest") return !next.includes("href=\"/__grok/manifest.webmanifest\"");

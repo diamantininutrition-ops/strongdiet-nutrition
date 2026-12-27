@@ -26,6 +26,36 @@ export const Route = createFileRoute("/preparation-a2p")({
         content:
           "Un plan nutritionnel sur mesure pour performer : analyse, objectifs, compétition et récupération. Préparation A2P par Valentin DIAMANTINI, nutritionniste du sport à Metz.",
       },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Préparation nutritionnelle A2P",
+          serviceType: "Préparation nutritionnelle",
+          url: "https://www.strongdiet-nutrition.com/preparation-a2p/",
+          provider: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" },
+        },
+      },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Accueil",
+              item: "https://www.strongdiet-nutrition.com/",
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Préparation nutritionnelle A2P",
+              item: "https://www.strongdiet-nutrition.com/preparation-a2p/",
+            },
+          ],
+        },
+      },
     ],
     links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/preparation-a2p/" }],
   }),
@@ -251,7 +281,7 @@ export function PreparationPage() {
               <div className="etapes">
                 <section>
                   <h4>
-                    <span className="numero">01 —</span> Premier contact
+                    <span className="numero">01.</span> Premier contact
                   </h4>
                   <p>
                     Renseigne le formulaire en bas de page pour me permettre de découvrir ta discipline,
@@ -260,7 +290,7 @@ export function PreparationPage() {
                 </section>
                 <section>
                   <h4>
-                    <span className="numero">02 —</span> Définissons tes ambitions
+                    <span className="numero">02.</span> Définissons tes ambitions
                   </h4>
                   <p>
                     Lors d’un premier échange téléphonique ou en visioconférence, nous approfondissons
@@ -270,7 +300,7 @@ export function PreparationPage() {
                 </section>
                 <section>
                   <h4>
-                    <span className="numero">03 —</span> Validation du programme
+                    <span className="numero">03.</span> Validation du programme
                   </h4>
                   <p>
                     À partir de nos échanges, je te propose une préparation nutritionnelle entièrement
@@ -280,7 +310,7 @@ export function PreparationPage() {
                 </section>
                 <section>
                   <h4>
-                    <span className="numero">04 —</span> Planification de ta progression
+                    <span className="numero">04.</span> Planification de ta progression
                   </h4>
                   <p>
                     Une fois ton devis validé, ta préparation est programmée avec précision. Consultations,

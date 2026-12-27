@@ -1,6 +1,6 @@
 import { S as require_jsx_runtime, b as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { n as SiteHeader, r as SiteFooter } from "./router-DhINxrDE.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/confidentialite-BnPiAhMA.js
+import { n as SiteHeader, r as SiteFooter } from "./router-F_8PuWR3.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/confidentialite-DZK0XzYx.js
 var import_jsx_runtime = require_jsx_runtime();
 function PrivacyPage() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -22,10 +22,10 @@ function PrivacyPage() {
 						className: "mt-8 flex flex-col gap-5 text-base leading-relaxed",
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Valentin Diamantini, diététicien-nutritionniste, est responsable du traitement des données envoyées via le formulaire de contact de Strong Diet." }),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Les informations demandées — prénom et nom, email, téléphone s’il est renseigné, objet et message — servent uniquement à te recontacter au sujet de ta demande." }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Les informations demandées, prénom et nom, email, téléphone s’il est renseigné, objet et message, servent uniquement à vous recontacter au sujet de votre demande." }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Elles ne sont pas vendues ni cédées à des tiers. Elles sont transmises par un service d’envoi de formulaire (Web3Forms) afin que le message arrive dans la messagerie de Strong Diet." }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-								"Tu peux demander l’accès, la rectification ou la suppression de tes données en écrivant à",
+								"Vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à",
 								" ",
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
 									className: "text-forest underline underline-offset-4",

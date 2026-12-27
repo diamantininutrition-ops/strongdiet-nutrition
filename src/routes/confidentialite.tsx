@@ -24,6 +24,26 @@ export const Route = createFileRoute("/confidentialite")({
         content:
           "Comment STRONGDIET collecte, utilise et protège vos données personnelles transmises via les formulaires du site.",
       },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Accueil",
+              item: "https://www.strongdiet-nutrition.com/",
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Politique de confidentialité",
+              item: "https://www.strongdiet-nutrition.com/confidentialite/",
+            },
+          ],
+        },
+      },
     ],
     links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/confidentialite/" }],
   }),
@@ -47,9 +67,9 @@ function PrivacyPage() {
             traitement des données envoyées via le formulaire de contact de Strong Diet.
           </p>
           <p>
-            Les informations demandées — prénom et nom, email, téléphone s’il est
-            renseigné, objet et message — servent uniquement à te recontacter au sujet
-            de ta demande.
+            Les informations demandées, prénom et nom, email, téléphone s’il est
+            renseigné, objet et message, servent uniquement à vous recontacter au sujet
+            de votre demande.
           </p>
           <p>
             Elles ne sont pas vendues ni cédées à des tiers. Elles sont transmises par
@@ -57,7 +77,7 @@ function PrivacyPage() {
             dans la messagerie de Strong Diet.
           </p>
           <p>
-            Tu peux demander l’accès, la rectification ou la suppression de tes
+            Vous pouvez demander l’accès, la rectification ou la suppression de vos
             données en écrivant à{" "}
             <a className="text-forest underline underline-offset-4" href="mailto:diamantini.nutrition@gmail.com">
               diamantini.nutrition@gmail.com

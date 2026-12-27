@@ -1,7 +1,7 @@
 import { i as __toESM } from "../_runtime.mjs";
 import { J as require_react, S as require_jsx_runtime, b as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { a as block2, c as block5, d as cn, f as BlockClose, i as block1, l as block7, n as SiteHeader, o as block3, r as SiteFooter, s as block4, u as site } from "./router-DhINxrDE.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-kWIbWAuD.js
+import { a as block2, c as block5, d as cn, f as BlockClose, i as block1, l as block7, n as SiteHeader, o as block3, r as SiteFooter, s as block4, u as site } from "./router-F_8PuWR3.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-DI5KvedA.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function AxisMark({ src, width, height }) {
@@ -1402,7 +1402,7 @@ function BlockOffers() {
 							})]
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
 							className: "font-display text-lg text-ink-fg sm:text-xl",
-							children: ["1 heure — ", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							children: ["1 heure : ", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 								className: "text-2xl font-semibold sm:text-3xl",
 								children: "75 €"
 							})]

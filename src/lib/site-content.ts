@@ -15,7 +15,7 @@ export type AxisItem = {
 
 export const site = {
   name: "Strong Diet",
-  title: "Strong Diet — Nutrition du sport",
+  title: "Strong Diet : Nutrition du sport",
   description:
     "Une approche nutritionnelle conçue pour la haute performance, auprès de combattants professionnels, d’athlètes olympiques et de sportifs de haut niveau.",
   bookingUrl:

@@ -4,7 +4,7 @@ import { t as TriangleAlert } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
 import { n as clsx } from "../_libs/class-variance-authority+clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-DhINxrDE.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-F_8PuWR3.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var __defProp = Object.defineProperty;
@@ -35,7 +35,7 @@ function AppErrorComponent({ error }) {
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 				className: "max-w-md text-sm break-words text-zinc-500 dark:text-zinc-400",
-				children: error.message || "An unexpected error occurred. Try reloading the page."
+				children: error instanceof Error && error.message ? error.message : "An unexpected error occurred. Try reloading the page."
 			})
 		]
 	});
@@ -610,7 +610,7 @@ function faqEntries() {
 		answer: item.a.map((paragraph) => plain(paragraph).replace(/\s+/g, " ").trim()).join("\n\n")
 	}));
 }
-var $$splitComponentImporter$3 = () => import("./routes-kWIbWAuD.mjs");
+var $$splitComponentImporter$3 = () => import("./routes-DI5KvedA.mjs");
 var title$1 = "Nutritionniste du sport à Metz | STRONGDIET";
 var description$1 = "Diététicien-nutritionniste du sport à Metz (Moselle, Grand Est). Consultations individuelles et préparation nutritionnelle A2P. Valentin DIAMANTINI.";
 var Route$4 = createFileRoute("/")({
@@ -647,32 +647,120 @@ var Route$4 = createFileRoute("/")({
 			},
 			{ "script:ld+json": {
 				"@context": "https://schema.org",
-				"@graph": [{
-					"@type": "ProfessionalService",
-					"@id": "https://www.strongdiet-nutrition.com/#strongdiet",
-					name: "StrongDiet",
-					url: "https://www.strongdiet-nutrition.com/",
-					telephone: "+33782593110",
-					address: {
-						"@type": "PostalAddress",
-						streetAddress: "5 rue Xavier Roussel",
-						postalCode: "57050",
-						addressLocality: "Metz",
-						addressCountry: "FR"
+				"@graph": [
+					{
+						"@type": ["ProfessionalService", "MedicalBusiness"],
+						"@id": "https://www.strongdiet-nutrition.com/#strongdiet",
+						name: "StrongDiet",
+						url: "https://www.strongdiet-nutrition.com/",
+						description: "Accompagnement en nutrition du sport par Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz, au cabinet.",
+						telephone: "+33782593110",
+						email: "diamantini.nutrition@gmail.com",
+						image: "https://www.strongdiet-nutrition.com/og.jpg",
+						logo: "https://www.strongdiet-nutrition.com/logo-header.webp",
+						priceRange: "75 €",
+						medicalSpecialty: "https://schema.org/DietNutrition",
+						address: {
+							"@type": "PostalAddress",
+							streetAddress: "5 rue Xavier Roussel",
+							postalCode: "57050",
+							addressLocality: "Metz",
+							addressRegion: "Grand Est",
+							addressCountry: "FR"
+						},
+						geo: {
+							"@type": "GeoCoordinates",
+							latitude: 49.131063,
+							longitude: 6.140436
+						},
+						areaServed: [
+							{
+								"@type": "City",
+								name: "Metz"
+							},
+							{
+								"@type": "AdministrativeArea",
+								name: "Moselle"
+							},
+							{
+								"@type": "AdministrativeArea",
+								name: "Grand Est"
+							},
+							{
+								"@type": "Country",
+								name: "France"
+							}
+						],
+						knowsAbout: [
+							"Nutrition du sport",
+							"Nutrition du sportif",
+							"Biostratégie fonctionnelle",
+							"Sports de combat",
+							"Endurance",
+							"Sports de force",
+							"Gestion du poids du sportif",
+							"Compétition",
+							"Récupération",
+							"Compléments alimentaires"
+						],
+						hasOfferCatalog: {
+							"@type": "OfferCatalog",
+							name: "Accompagnements StrongDiet",
+							itemListElement: [{
+								"@type": "Offer",
+								name: "Consultation individuelle en nutrition du sport",
+								price: "75",
+								priceCurrency: "EUR"
+							}, {
+								"@type": "Offer",
+								name: "Préparation nutritionnelle A2P",
+								description: "Sur devis"
+							}]
+						},
+						founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" }
 					},
-					founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" }
-				}, {
-					"@type": "Person",
-					"@id": "https://www.strongdiet-nutrition.com/#valentin",
-					name: "Valentin DIAMANTINI",
-					jobTitle: "Diététicien nutritionniste du sport",
-					worksFor: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" },
-					sameAs: [
-						"https://diamantini-nutrition.fr/",
-						"https://www.instagram.com/strongdiet_nutrition/",
-						"https://www.doctolib.fr/dieteticien/metz/valentin-diamantini"
-					]
-				}]
+					{
+						"@type": "Person",
+						"@id": "https://www.strongdiet-nutrition.com/#valentin",
+						name: "Valentin DIAMANTINI",
+						jobTitle: "Diététicien nutritionniste du sport",
+						identifier: {
+							"@type": "PropertyValue",
+							propertyID: "RPPS",
+							value: "10007715815"
+						},
+						hasCredential: [{
+							"@type": "EducationalOccupationalCredential",
+							name: "DUT Génie biologique option diététique",
+							recognizedBy: {
+								"@type": "CollegeOrUniversity",
+								name: "IUT Nancy-Brabois"
+							}
+						}, {
+							"@type": "EducationalOccupationalCredential",
+							name: "DIU européen de nutrition clinique et métabolisme"
+						}],
+						affiliation: {
+							"@type": "Organization",
+							name: "CREPS de Lorraine"
+						},
+						worksFor: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" },
+						sameAs: [
+							"https://diamantini-nutrition.fr/",
+							"https://www.instagram.com/strongdiet_nutrition/",
+							"https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
+							"https://www.madietenligne.fr/annuaire/valentin-diamantini"
+						]
+					},
+					{
+						"@type": "WebSite",
+						"@id": "https://www.strongdiet-nutrition.com/#website",
+						url: "https://www.strongdiet-nutrition.com/",
+						name: "StrongDiet",
+						inLanguage: "fr-FR",
+						publisher: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" }
+					}
+				]
 			} },
 			{ "script:ld+json": {
 				"@context": "https://schema.org",
@@ -691,7 +779,7 @@ var Route$4 = createFileRoute("/")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$2 = () => import("./confidentialite-BnPiAhMA.mjs");
+var $$splitComponentImporter$2 = () => import("./confidentialite-DZK0XzYx.mjs");
 var Route$3 = createFileRoute("/confidentialite")({
 	head: () => ({
 		meta: [
@@ -719,7 +807,22 @@ var Route$3 = createFileRoute("/confidentialite")({
 			{
 				name: "twitter:description",
 				content: "Comment STRONGDIET collecte, utilise et protège vos données personnelles transmises via les formulaires du site."
-			}
+			},
+			{ "script:ld+json": {
+				"@context": "https://schema.org",
+				"@type": "BreadcrumbList",
+				itemListElement: [{
+					"@type": "ListItem",
+					position: 1,
+					name: "Accueil",
+					item: "https://www.strongdiet-nutrition.com/"
+				}, {
+					"@type": "ListItem",
+					position: 2,
+					name: "Politique de confidentialité",
+					item: "https://www.strongdiet-nutrition.com/confidentialite/"
+				}]
+			} }
 		],
 		links: [{
 			rel: "canonical",
@@ -728,7 +831,7 @@ var Route$3 = createFileRoute("/confidentialite")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$2, "component")
 });
-var $$splitComponentImporter$1 = () => import("./contact-BJ6sb_gz.mjs");
+var $$splitComponentImporter$1 = () => import("./contact-AgbQizjJ.mjs");
 var Route$2 = createFileRoute("/contact")({
 	head: () => ({
 		meta: [
@@ -759,6 +862,21 @@ var Route$2 = createFileRoute("/contact")({
 			},
 			{ "script:ld+json": {
 				"@context": "https://schema.org",
+				"@type": "BreadcrumbList",
+				itemListElement: [{
+					"@type": "ListItem",
+					position: 1,
+					name: "Accueil",
+					item: "https://www.strongdiet-nutrition.com/"
+				}, {
+					"@type": "ListItem",
+					position: 2,
+					name: "Contact",
+					item: "https://www.strongdiet-nutrition.com/contact/"
+				}]
+			} },
+			{ "script:ld+json": {
+				"@context": "https://schema.org",
 				"@type": "ContactPage",
 				url: "https://www.strongdiet-nutrition.com/contact/",
 				mainEntity: {
@@ -784,7 +902,7 @@ var Route$2 = createFileRoute("/contact")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./mentions-legales-CforwBA4.mjs");
+var $$splitComponentImporter = () => import("./mentions-legales-D4HjUeAh.mjs");
 var title = "Mentions légales | STRONGDIET";
 var description = "Mentions légales de StrongDiet, site édité par Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz.";
 var Route$1 = createFileRoute("/mentions-legales")({
@@ -818,7 +936,22 @@ var Route$1 = createFileRoute("/mentions-legales")({
 			{
 				name: "twitter:description",
 				content: description
-			}
+			},
+			{ "script:ld+json": {
+				"@context": "https://schema.org",
+				"@type": "BreadcrumbList",
+				itemListElement: [{
+					"@type": "ListItem",
+					position: 1,
+					name: "Accueil",
+					item: "https://www.strongdiet-nutrition.com/"
+				}, {
+					"@type": "ListItem",
+					position: 2,
+					name: "Mentions légales",
+					item: "https://www.strongdiet-nutrition.com/mentions-legales/"
+				}]
+			} }
 		],
 		links: [{
 			rel: "canonical",
@@ -832,7 +965,7 @@ function cn(...inputs) {
 }
 var site = {
 	name: "Strong Diet",
-	title: "Strong Diet — Nutrition du sport",
+	title: "Strong Diet : Nutrition du sport",
 	description: "Une approche nutritionnelle conçue pour la haute performance, auprès de combattants professionnels, d’athlètes olympiques et de sportifs de haut niveau.",
 	bookingUrl: "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936",
 	doctolibProfile: "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini"
@@ -1242,7 +1375,30 @@ var Route = createFileRoute("/preparation-a2p")({
 			{
 				name: "twitter:description",
 				content: "Un plan nutritionnel sur mesure pour performer : analyse, objectifs, compétition et récupération. Préparation A2P par Valentin DIAMANTINI, nutritionniste du sport à Metz."
-			}
+			},
+			{ "script:ld+json": {
+				"@context": "https://schema.org",
+				"@type": "Service",
+				name: "Préparation nutritionnelle A2P",
+				serviceType: "Préparation nutritionnelle",
+				url: "https://www.strongdiet-nutrition.com/preparation-a2p/",
+				provider: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" }
+			} },
+			{ "script:ld+json": {
+				"@context": "https://schema.org",
+				"@type": "BreadcrumbList",
+				itemListElement: [{
+					"@type": "ListItem",
+					position: 1,
+					name: "Accueil",
+					item: "https://www.strongdiet-nutrition.com/"
+				}, {
+					"@type": "ListItem",
+					position: 2,
+					name: "Préparation nutritionnelle A2P",
+					item: "https://www.strongdiet-nutrition.com/preparation-a2p/"
+				}]
+			} }
 		],
 		links: [{
 			rel: "canonical",
@@ -1512,19 +1668,19 @@ function PreparationPage() {
 										children: [
 											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h4", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 												className: "numero",
-												children: "01 —"
+												children: "01."
 											}), " Premier contact"] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Renseigne le formulaire en bas de page pour me permettre de découvrir ta discipline, ton profil et tes premiers objectifs en tête." })] }),
 											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h4", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 												className: "numero",
-												children: "02 —"
+												children: "02."
 											}), " Définissons tes ambitions"] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Lors d’un premier échange téléphonique ou en visioconférence, nous approfondissons ton projet sportif, tes contraintes et tes perspectives de progression. Tu reçois ensuite un récapitulatif afin de valider ensemble les objectifs de ta préparation." })] }),
 											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h4", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 												className: "numero",
-												children: "03 —"
+												children: "03."
 											}), " Validation du programme"] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "À partir de nos échanges, je te propose une préparation nutritionnelle entièrement personnalisée, accompagnée d’un devis détaillant les étapes et les moyens nécessaires à la réalisation de tes objectifs." })] }),
 											/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h4", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 												className: "numero",
-												children: "04 —"
+												children: "04."
 											}), " Planification de ta progression"] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Une fois ton devis validé, ta préparation est programmée avec précision. Consultations, phases de travail, objectifs intermédiaires et échéances sportives s’organisent autour d’une stratégie commune." })] })
 										]
 									}),

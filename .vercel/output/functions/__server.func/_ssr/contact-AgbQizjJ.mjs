@@ -1,8 +1,8 @@
 import { i as __toESM } from "../_runtime.mjs";
 import { J as require_react, S as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as cva } from "../_libs/class-variance-authority+clsx.mjs";
-import { d as cn, n as SiteHeader, r as SiteFooter } from "./router-DhINxrDE.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/contact-BJ6sb_gz.js
+import { d as cn, n as SiteHeader, r as SiteFooter } from "./router-F_8PuWR3.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/contact-AgbQizjJ.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var buttonVariants = cva("inline-flex items-center justify-center gap-2 font-medium tracking-tight disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-2 focus-visible:outline-offset-2", {
@@ -151,7 +151,6 @@ function ContactPage() {
 									children: "diamantini.nutrition@gmail.com"
 								})
 							] }),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Horaires : [À confirmer par Valentin]" }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Consultations au cabinet à Metz" }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
 								href: "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936",

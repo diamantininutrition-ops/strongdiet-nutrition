@@ -32,6 +32,26 @@ export const Route = createFileRoute("/contact")({
       {
         "script:ld+json": {
           "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            {
+              "@type": "ListItem",
+              position: 1,
+              name: "Accueil",
+              item: "https://www.strongdiet-nutrition.com/",
+            },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Contact",
+              item: "https://www.strongdiet-nutrition.com/contact/",
+            },
+          ],
+        },
+      },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
           "@type": "ContactPage",
           url: "https://www.strongdiet-nutrition.com/contact/",
           mainEntity: {
@@ -141,7 +161,6 @@ function ContactPage() {
               diamantini.nutrition@gmail.com
             </a>
           </p>
-          <p>Horaires : [À confirmer par Valentin]</p>
           <p>Consultations au cabinet à Metz</p>
           <p>
             <a
