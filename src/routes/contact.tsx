@@ -14,7 +14,41 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Parlons de votre saison. Contactez Valentin DIAMANTINI, nutritionniste du sport à Metz, pour un accompagnement nutritionnel des sportifs et athlètes de haut niveau.",
+          "Parlons de ta saison. Contacte Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz, pour un accompagnement nutritionnel des sportifs.",
+      },
+      { property: "og:title", content: "Contact | Nutritionniste du sport à Metz | STRONGDIET" },
+      {
+        property: "og:description",
+        content:
+          "Parlons de ta saison. Contacte Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz, pour un accompagnement nutritionnel des sportifs.",
+      },
+      { property: "og:url", content: "https://www.strongdiet-nutrition.com/contact/" },
+      { name: "twitter:title", content: "Contact | Nutritionniste du sport à Metz | STRONGDIET" },
+      {
+        name: "twitter:description",
+        content:
+          "Parlons de ta saison. Contacte Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz, pour un accompagnement nutritionnel des sportifs.",
+      },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          url: "https://www.strongdiet-nutrition.com/contact/",
+          mainEntity: {
+            "@type": "ProfessionalService",
+            "@id": "https://www.strongdiet-nutrition.com/#strongdiet",
+            name: "StrongDiet",
+            telephone: "+33782593110",
+            email: "diamantini.nutrition@gmail.com",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "5 rue Xavier Roussel",
+              postalCode: "57050",
+              addressLocality: "Metz",
+              addressCountry: "FR",
+            },
+          },
+        },
       },
     ],
     links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/contact/" }],
@@ -87,11 +121,46 @@ function ContactPage() {
           Contact
         </p>
         <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-ink-fg sm:text-5xl">
-          Parlons de votre saison.
+          Parlons de ta saison.
         </h1>
+        <h2 className="mt-6 font-display text-xl font-semibold tracking-tight text-ink-fg sm:text-2xl">
+          Coordonnées du cabinet à Metz
+        </h2>
+        <div className="mt-4 flex flex-col gap-1 text-base leading-relaxed text-ink-fg">
+          <p>Valentin DIAMANTINI, StrongDiet</p>
+          <p>Adresse : 5 rue Xavier Roussel, 57050 Metz</p>
+          <p>
+            Téléphone :{" "}
+            <a href="tel:+33782593110" className="underline underline-offset-4">
+              07 82 59 31 10
+            </a>
+          </p>
+          <p>
+            E-mail :{" "}
+            <a href="mailto:diamantini.nutrition@gmail.com" className="underline underline-offset-4">
+              diamantini.nutrition@gmail.com
+            </a>
+          </p>
+          <p>Horaires : [À confirmer par Valentin]</p>
+          <p>Consultations au cabinet à Metz</p>
+          <p>
+            <a
+              href="https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4"
+            >
+              Prendre rendez-vous sur Doctolib
+            </a>
+          </p>
+          <p>
+            <a href="/preparation-a2p/" className="underline underline-offset-4">
+              Préparation nutritionnelle A2P
+            </a>
+          </p>
+        </div>
         <p className="mt-5 text-base leading-relaxed text-muted">
-          Un échange, sans formulaire interminable. Dites qui vous êtes et ce
-          que vous visez.
+          Un échange, sans formulaire interminable. Dis qui tu es et ce que tu vises.
         </p>
 
         {status === "sent" ? (

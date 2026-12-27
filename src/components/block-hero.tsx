@@ -12,6 +12,9 @@ export function BlockHero() {
             <h1 className="font-display text-sm font-medium text-muted lg:text-2xl lg:font-bold lg:tracking-tight">
               {block1.pretitle}
             </h1>
+            <p className="mt-2 font-display text-sm font-medium text-muted lg:text-base">
+              Diététicien-nutritionniste du sport à Metz
+            </p>
 
             <p className="mt-5 font-display text-hero font-semibold leading-none tracking-display whitespace-nowrap text-gold">
               {block1.line1}

@@ -4,7 +4,7 @@ import { BlockBio } from "@/components/block-bio";
 import { BlockBook } from "@/components/block-book";
 import { BlockHero } from "@/components/block-hero";
 import { BlockPillars } from "@/components/block-pillars";
-import { BlockClose } from "@/components/block-close";
+import { BlockClose, faqEntries } from "@/components/block-close";
 import { BlockContact } from "@/components/block-contact";
 import { BlockMark } from "@/components/block-mark";
 import { BlockStart } from "@/components/block-start";
@@ -12,18 +12,21 @@ import { BlockWhy } from "@/components/block-why";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
-const title = "Nutrition du sport | STRONGDIET";
+const title = "Nutritionniste du sport à Metz | STRONGDIET";
 const description =
-  "La nutrition du sportif pensée pour le haut niveau. Analyse, individualisation et accompagnement. Valentin DIAMANTINI, Nutritionniste du sport.";
+  "Diététicien-nutritionniste du sport à Metz (Moselle, Grand Est). Consultations individuelles et préparation nutritionnelle A2P. Valentin DIAMANTINI.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/" }],
     meta: [
-      { title: "Nutritionniste du sport | STRONGDIET" },
+      { title },
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
+      { property: "og:url", content: "https://www.strongdiet-nutrition.com/" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
       {
         "script:ld+json": {
           "@context": "https://schema.org",
@@ -58,6 +61,21 @@ export const Route = createFileRoute("/")({
           ],
         },
       },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://www.strongdiet-nutrition.com/#faq",
+          mainEntity: faqEntries().map((item) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.answer,
+            },
+          })),
+        },
+      },
     ],
   }),
   component: Home,
@@ -79,6 +97,12 @@ function Home() {
         <BlockMark />
         <BlockClose />
       </main>
+      <p className="bg-paper px-5 py-6 text-center text-xs leading-relaxed text-muted sm:px-8">
+        StrongDiet, c'est l'accompagnement en nutrition du sport de Valentin DIAMANTINI,
+        diététicien-nutritionniste du sport à Metz (Moselle, Grand Est). Les consultations ont lieu
+        au cabinet, 5 rue Xavier Roussel, 57050 Metz. Diététicien diplômé d'État, RPPS 10007715815.
+        Téléphone : 07 82 59 31 10.
+      </p>
       <SiteFooter tone="paper" />
     </div>
   );

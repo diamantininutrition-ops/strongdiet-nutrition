@@ -1,13 +1,5 @@
 import { useRouterState } from "@tanstack/react-router";
 
-function scrollTo(id: string) {
-  if (window.location.pathname !== "/") {
-    window.location.assign(`/#${id}`);
-    return;
-  }
-  document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
-}
-
 function Brand() {
   return (
     <>
@@ -46,20 +38,15 @@ export function SiteHeader() {
           <Brand />
         </a>
         <nav className="ml-auto flex shrink-0 items-center gap-2 sm:gap-5">
-          <button
-            type="button"
-            onClick={() => scrollTo("contact")}
-            className="text-xs font-medium text-ink sm:text-base"
-          >
+          <a href="/contact/" className="text-xs font-medium text-ink sm:text-base">
             Contact
-          </button>
-          <button
-            type="button"
-            onClick={() => scrollTo("produits")}
+          </a>
+          <a
+            href="/#produits"
             className="inline-flex h-9 items-center rounded-full bg-gold px-2.5 text-[0.65rem] font-semibold text-ink sm:h-11 sm:px-5 sm:text-sm"
           >
             Prendre rendez-vous
-          </button>
+          </a>
         </nav>
       </div>
     </header>

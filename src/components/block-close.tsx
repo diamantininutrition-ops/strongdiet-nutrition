@@ -1,6 +1,6 @@
-import { useState } from "react";
+import type { ReactNode } from "react";
 
-const questions = [
+export const questions: { q: string; a: ReactNode[] }[] = [
   {
     q: "Quelle nutrition pour le sport ?",
     a: [
@@ -128,44 +128,52 @@ const questions = [
 ];
 
 export function BlockClose() {
-  const [open, setOpen] = useState<number | null>(null);
-
   return (
     <section data-block="10" className="bg-ink px-5 py-16 text-fg sm:px-8 sm:py-20">
       <div className="mx-auto max-w-3xl">
         <p className="text-center font-display text-5xl font-bold tracking-tight sm:text-7xl">FAQ</p>
         <div className="mt-12 border-t border-white/20">
-          {questions.map((item, index) => {
-            const isOpen = open === index;
-            return (
-              <div key={item.q} className="border-b border-white/20">
-                <h3>
-                  <button
-                    type="button"
-                    aria-expanded={isOpen}
-                    onClick={() => setOpen(isOpen ? null : index)}
-                    className="flex w-full items-center justify-between gap-6 py-5 text-left font-display text-lg font-semibold sm:text-2xl"
-                  >
-                    {item.q}
-                    <span className="shrink-0 text-2xl font-light text-mustard" aria-hidden="true">
-                      {isOpen ? "−" : "+"}
-                    </span>
-                  </button>
-                </h3>
-                {isOpen ? (
-                  <div className="flex flex-col gap-4 pb-6">
-                    {item.a.map((paragraph, paragraphIndex) => (
-                      <p key={paragraphIndex} className="text-base leading-relaxed text-white/80">
-                        {paragraph}
-                      </p>
-                    ))}
-                  </div>
-                ) : null}
+          {questions.map((item) => (
+            <details key={item.q} className="group border-b border-white/20">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-left marker:content-none [&::-webkit-details-marker]:hidden">
+                <h3 className="font-display text-lg font-semibold sm:text-2xl">{item.q}</h3>
+                <span className="shrink-0 text-2xl font-light text-mustard group-open:hidden" aria-hidden="true">
+                  +
+                </span>
+                <span className="hidden shrink-0 text-2xl font-light text-mustard group-open:inline" aria-hidden="true">
+                  −
+                </span>
+              </summary>
+              <div className="flex flex-col gap-4 pb-6">
+                {item.a.map((paragraph, paragraphIndex) => (
+                  <p key={paragraphIndex} className="text-base leading-relaxed text-white/80">
+                    {paragraph}
+                  </p>
+                ))}
               </div>
-            );
-          })}
+            </details>
+          ))}
         </div>
       </div>
     </section>
   );
+}
+
+function plain(node: ReactNode): string {
+  if (node == null || typeof node === "boolean") return "";
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(plain).join("");
+  if (typeof node === "object" && "props" in node) {
+    return plain((node as { props: { children?: ReactNode } }).props.children);
+  }
+  return "";
+}
+
+export function faqEntries() {
+  return questions.map((item) => ({
+    question: item.q,
+    answer: item.a
+      .map((paragraph) => plain(paragraph).replace(/\s+/g, " ").trim())
+      .join("\n\n"),
+  }));
 }

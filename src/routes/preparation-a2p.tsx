@@ -13,6 +13,19 @@ export const Route = createFileRoute("/preparation-a2p")({
         content:
           "Un plan nutritionnel sur mesure pour performer : analyse, objectifs, compétition et récupération. Préparation A2P par Valentin DIAMANTINI, nutritionniste du sport à Metz.",
       },
+      { property: "og:title", content: "Préparation nutritionnelle A2P | STRONGDIET" },
+      {
+        property: "og:description",
+        content:
+          "Un plan nutritionnel sur mesure pour performer : analyse, objectifs, compétition et récupération. Préparation A2P par Valentin DIAMANTINI, nutritionniste du sport à Metz.",
+      },
+      { property: "og:url", content: "https://www.strongdiet-nutrition.com/preparation-a2p/" },
+      { name: "twitter:title", content: "Préparation nutritionnelle A2P | STRONGDIET" },
+      {
+        name: "twitter:description",
+        content:
+          "Un plan nutritionnel sur mesure pour performer : analyse, objectifs, compétition et récupération. Préparation A2P par Valentin DIAMANTINI, nutritionniste du sport à Metz.",
+      },
     ],
     links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/preparation-a2p/" }],
   }),
@@ -424,14 +437,14 @@ export function PreparationPage() {
                       <span className="font-display text-xs font-bold uppercase tracking-[0.12em]">
                         Nom <span className="text-[#e10600]">*</span>
                       </span>
-                      <input name="nom" autoComplete="family-name" placeholder="Entrez votre nom" className={field} />
+                      <input name="nom" autoComplete="family-name" placeholder="Entre ton nom" className={field} />
                     </label>
 
                     <label className="block">
                       <span className="font-display text-xs font-bold uppercase tracking-[0.12em]">
                         Prénom <span className="text-[#e10600]">*</span>
                       </span>
-                      <input name="prenom" autoComplete="given-name" placeholder="Entrez votre prénom" className={field} />
+                      <input name="prenom" autoComplete="given-name" placeholder="Entre ton prénom" className={field} />
                     </label>
 
                     <label className="block">
@@ -445,7 +458,7 @@ export function PreparationPage() {
                       <legend className="font-display text-xs font-bold uppercase tracking-[0.12em]">
                         Niveau <span className="text-[#e10600]">*</span>
                       </legend>
-                      <p className="mt-1 text-sm text-white/55">Sélectionnez votre niveau</p>
+                      <p className="mt-1 text-sm text-white/55">Sélectionne ton niveau</p>
                       <div className="mt-2 grid grid-cols-2 rounded-md border border-white/35">
                         <label className="flex items-center gap-3 border-r border-white/25 px-4 py-3">
                           <input type="radio" name="niveau" value="Professionnel" className="size-4 accent-[#e10600]" />
@@ -463,12 +476,12 @@ export function PreparationPage() {
                         Objectifs <span className="text-[#e10600]">*</span>
                       </span>
                       <p className="mt-1 text-sm text-white/55">
-                        Décrivez vos objectifs nutritionnels, vos contraintes, vos habitudes alimentaires, etc.
+                        Décris tes objectifs nutritionnels, tes contraintes, tes habitudes alimentaires, etc.
                       </p>
                       <textarea
                         name="objectifs"
                         rows={5}
-                        placeholder="Décrivez vos objectifs nutritionnels, vos contraintes, les problématiques personnelles, etc."
+                        placeholder="Décris tes objectifs nutritionnels, tes contraintes, tes habitudes alimentaires, etc."
                         className={`${field} min-h-32 resize-y`}
                       />
                     </label>
@@ -484,7 +497,7 @@ export function PreparationPage() {
                       <span className="font-display text-xs font-bold uppercase tracking-[0.12em]">
                         Adresse mail <span className="text-[#e10600]">*</span>
                       </span>
-                      <input name="email" type="email" autoComplete="email" placeholder="Ex. : votre.email@exemple.fr" className={field} />
+                      <input name="email" type="email" autoComplete="email" placeholder="Ex. : ton.email@exemple.fr" className={field} />
                     </label>
 
                     <div>
@@ -543,7 +556,7 @@ export function PreparationPage() {
                 <svg viewBox="0 0 24 24" className="mt-0.5 size-5 shrink-0 text-[#e10600]" aria-hidden="true">
                   <path d="M12 3.2 19 6v6.2c0 4.2-2.8 7.2-7 8.6-4.2-1.4-7-4.4-7-8.6V6l7-2.8Z" fill="none" stroke="currentColor" strokeWidth="1.6" />
                 </svg>
-                <span>Vos données sont sécurisées et utilisées uniquement dans le cadre de votre demande.</span>
+                <span>Tes données sont sécurisées et utilisées uniquement dans le cadre de ta demande.</span>
               </p>
             </div>
           </section>

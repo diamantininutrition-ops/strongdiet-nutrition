@@ -1,8 +1,8 @@
 import { i as __toESM } from "../_runtime.mjs";
 import { J as require_react, S as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { t as cva } from "../_libs/class-variance-authority+clsx.mjs";
-import { n as SiteHeader, r as cn, t as SiteFooter } from "./site-header-CTaQ_ged.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/contact-DlMPPBQT.js
+import { d as cn, n as SiteHeader, r as SiteFooter } from "./router-DhINxrDE.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/contact-BJ6sb_gz.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var buttonVariants = cva("inline-flex items-center justify-center gap-2 font-medium tracking-tight disabled:opacity-50 disabled:pointer-events-none focus-visible:outline-2 focus-visible:outline-offset-2", {
@@ -122,11 +122,54 @@ function ContactPage() {
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
 						className: "mt-4 font-display text-4xl font-semibold tracking-tight text-ink-fg sm:text-5xl",
-						children: "Parlons de votre saison."
+						children: "Parlons de ta saison."
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+						className: "mt-6 font-display text-xl font-semibold tracking-tight text-ink-fg sm:text-2xl",
+						children: "Coordonnées du cabinet à Metz"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "mt-4 flex flex-col gap-1 text-base leading-relaxed text-ink-fg",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Valentin DIAMANTINI, StrongDiet" }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Adresse : 5 rue Xavier Roussel, 57050 Metz" }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
+								"Téléphone :",
+								" ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+									href: "tel:+33782593110",
+									className: "underline underline-offset-4",
+									children: "07 82 59 31 10"
+								})
+							] }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
+								"E-mail :",
+								" ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+									href: "mailto:diamantini.nutrition@gmail.com",
+									className: "underline underline-offset-4",
+									children: "diamantini.nutrition@gmail.com"
+								})
+							] }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Horaires : [À confirmer par Valentin]" }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Consultations au cabinet à Metz" }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+								href: "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936",
+								target: "_blank",
+								rel: "noopener noreferrer",
+								className: "underline underline-offset-4",
+								children: "Prendre rendez-vous sur Doctolib"
+							}) }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+								href: "/preparation-a2p/",
+								className: "underline underline-offset-4",
+								children: "Préparation nutritionnelle A2P"
+							}) })
+						]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-5 text-base leading-relaxed text-muted",
-						children: "Un échange, sans formulaire interminable. Dites qui vous êtes et ce que vous visez."
+						children: "Un échange, sans formulaire interminable. Dis qui tu es et ce que tu vises."
 					}),
 					status === "sent" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 						className: "mt-12 border-t border-hairline-dark pt-8 text-base text-ink-fg",

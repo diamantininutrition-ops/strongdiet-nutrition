@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ConfidentialiteRouteImport } from './routes/confidentialite'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as MentionsLegalesRouteImport } from './routes/mentions-legales'
 import { Route as PreparationA2pRouteImport } from './routes/preparation-a2p'
 
 const IndexRoute = IndexRouteImport.update({
@@ -29,6 +30,11 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MentionsLegalesRoute = MentionsLegalesRouteImport.update({
+  id: '/mentions-legales',
+  path: '/mentions-legales',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PreparationA2pRoute = PreparationA2pRouteImport.update({
   id: '/preparation-a2p',
   path: '/preparation-a2p',
@@ -39,12 +45,14 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
   '/preparation-a2p': typeof PreparationA2pRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
   '/preparation-a2p': typeof PreparationA2pRoute
 }
 export interface FileRoutesById {
@@ -52,20 +60,38 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/confidentialite': typeof ConfidentialiteRoute
   '/contact': typeof ContactRoute
+  '/mentions-legales': typeof MentionsLegalesRoute
   '/preparation-a2p': typeof PreparationA2pRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/confidentialite' | '/contact' | '/preparation-a2p'
+  fullPaths:
+    | '/'
+    | '/confidentialite'
+    | '/contact'
+    | '/mentions-legales'
+    | '/preparation-a2p'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/confidentialite' | '/contact' | '/preparation-a2p'
-  id: '__root__' | '/' | '/confidentialite' | '/contact' | '/preparation-a2p'
+  to:
+    | '/'
+    | '/confidentialite'
+    | '/contact'
+    | '/mentions-legales'
+    | '/preparation-a2p'
+  id:
+    | '__root__'
+    | '/'
+    | '/confidentialite'
+    | '/contact'
+    | '/mentions-legales'
+    | '/preparation-a2p'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ConfidentialiteRoute: typeof ConfidentialiteRoute
   ContactRoute: typeof ContactRoute
+  MentionsLegalesRoute: typeof MentionsLegalesRoute
   PreparationA2pRoute: typeof PreparationA2pRoute
 }
 
@@ -92,6 +118,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mentions-legales': {
+      id: '/mentions-legales'
+      path: '/mentions-legales'
+      fullPath: '/mentions-legales'
+      preLoaderRoute: typeof MentionsLegalesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/preparation-a2p': {
       id: '/preparation-a2p'
       path: '/preparation-a2p'
@@ -106,6 +139,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ConfidentialiteRoute: ConfidentialiteRoute,
   ContactRoute: ContactRoute,
+  MentionsLegalesRoute: MentionsLegalesRoute,
   PreparationA2pRoute: PreparationA2pRoute,
 }
 export const routeTree = rootRouteImport

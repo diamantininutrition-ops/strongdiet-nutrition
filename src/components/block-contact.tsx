@@ -132,7 +132,7 @@ export function BlockContact() {
                       <path d="M5.5 19.2c.8-3.2 3.2-4.8 6.5-4.8s5.7 1.6 6.5 4.8" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
                     </svg>
                   </FieldIcon>
-                  <input name="name" autoComplete="name" placeholder="Votre prénom et nom" className={control} />
+                  <input name="name" autoComplete="name" placeholder="Ton prénom et nom" className={control} />
                 </span>
               </label>
 
@@ -147,7 +147,7 @@ export function BlockContact() {
                       <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" strokeWidth="1.7" />
                     </svg>
                   </FieldIcon>
-                  <input name="email" type="email" autoComplete="email" placeholder="Votre adresse email (ex: nom@exemple.fr)" className={control} />
+                  <input name="email" type="email" autoComplete="email" placeholder="Ton adresse email (ex: nom@exemple.fr)" className={control} />
                 </span>
               </label>
 
@@ -160,7 +160,7 @@ export function BlockContact() {
                         <path d="M8 4.5h2.2l1.1 3.2-1.6 1a12 12 0 0 0 5.6 5.6l1-1.6 3.2 1.1V16a2 2 0 0 1-2.2 2A14.5 14.5 0 0 1 6 6.7 2 2 0 0 1 8 4.5Z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
                       </svg>
                     </FieldIcon>
-                    <input name="phone" type="tel" autoComplete="tel" placeholder="Votre numéro de téléphone (facultatif)" className={control} />
+                    <input name="phone" type="tel" autoComplete="tel" placeholder="Ton numéro de téléphone (facultatif)" className={control} />
                   </span>
                 </label>
 
@@ -176,7 +176,7 @@ export function BlockContact() {
                     </FieldIcon>
                     <select name="objet" defaultValue="" className={`${control} appearance-none pr-10`}>
                       <option value="" disabled>
-                        Sélectionnez un objet
+                        Sélectionne un objet
                       </option>
                       {OBJECTS.map((item) => (
                         <option key={item} value={item}>
@@ -207,7 +207,7 @@ export function BlockContact() {
                   <textarea
                     name="message"
                     rows={6}
-                    placeholder="Votre message... (détails, objectifs, questions...)"
+                    placeholder="Ton message... (détails, objectifs, questions...)"
                     className={`${control} min-h-36 resize-y py-3`}
                   />
                 </span>
@@ -277,9 +277,9 @@ export function BlockContact() {
             <path d="m8.5 12 2.2 2.2 4.3-4.4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
           </svg>
           <span>
-            Vos données sont sécurisées et utilisées uniquement pour vous recontacter.
+            Tes données sont sécurisées et utilisées uniquement pour te recontacter.
             <br />
-            Vous pouvez exercer vos droits à tout moment.
+            Tu peux exercer tes droits à tout moment.
           </span>
         </p>
       </div>

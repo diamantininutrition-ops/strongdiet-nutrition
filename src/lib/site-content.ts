@@ -19,13 +19,14 @@ export const site = {
   description:
     "Une approche nutritionnelle conçue pour la haute performance, auprès de combattants professionnels, d’athlètes olympiques et de sportifs de haut niveau.",
   bookingUrl:
-    "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&telehealth=false&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936&source=profile&utm_campaign=gmb&utm_medium=organic&utm_source=google_appointment_redirect",
+    "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936",
+  doctolibProfile: "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
 };
 
 export const block1: HeroBlock = {
   id: 1,
   kind: "hero",
-  pretitle: "Nutritionniste du sport",
+  pretitle: "Nutritionniste du sport à Metz",
   line1: "Construis ta stratégie.",
   line2: "Atteins tes objectifs.",
   lede: "Une approche nutritionnelle conçue pour la haute performance et utilisée auprès de combattants professionnels, d’athlètes olympiques et de sportifs de haut niveau. Pensée pour mieux performer, récupérer plus vite et obtenir des résultats à la hauteur de l’engagement.",

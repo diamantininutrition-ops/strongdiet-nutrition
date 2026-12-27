@@ -11,6 +11,19 @@ export const Route = createFileRoute("/confidentialite")({
         content:
           "Comment STRONGDIET collecte, utilise et protège vos données personnelles transmises via les formulaires du site.",
       },
+      { property: "og:title", content: "Politique de confidentialité | STRONGDIET" },
+      {
+        property: "og:description",
+        content:
+          "Comment STRONGDIET collecte, utilise et protège vos données personnelles transmises via les formulaires du site.",
+      },
+      { property: "og:url", content: "https://www.strongdiet-nutrition.com/confidentialite/" },
+      { name: "twitter:title", content: "Politique de confidentialité | STRONGDIET" },
+      {
+        name: "twitter:description",
+        content:
+          "Comment STRONGDIET collecte, utilise et protège vos données personnelles transmises via les formulaires du site.",
+      },
     ],
     links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/confidentialite/" }],
   }),
