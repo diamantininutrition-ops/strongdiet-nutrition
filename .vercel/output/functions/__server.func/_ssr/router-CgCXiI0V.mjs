@@ -4,7 +4,7 @@ import { t as TriangleAlert } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
 import { n as clsx } from "../_libs/class-variance-authority+clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-XtS2PCBJ.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-CgCXiI0V.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var __defProp = Object.defineProperty;
@@ -305,7 +305,7 @@ function PreviewHostBridge() {
 	}, [router]);
 	return null;
 }
-var styles_default = "/assets/styles-BZ2uVeOm.css";
+var styles_default = "/assets/styles-DVARlgWp.css";
 var Route$6 = createRootRoute({
 	head: () => ({
 		meta: [
@@ -621,7 +621,7 @@ function faqEntries() {
 		answer: item.a.map((paragraph) => plain(paragraph).replace(/\s+/g, " ").trim()).join("\n\n")
 	}));
 }
-var $$splitComponentImporter$4 = () => import("./routes-BgB0xjf6.mjs");
+var $$splitComponentImporter$4 = () => import("./routes-B9tMjcai.mjs");
 var title$2 = "Nutritionniste du sport à Metz | STRONGDIET";
 var description$2 = "Diététicien-nutritionniste du sport à Metz (Moselle, Grand Est). Consultations individuelles et préparation nutritionnelle A2P. Valentin DIAMANTINI.";
 var Route$5 = createFileRoute("/")({
@@ -728,7 +728,8 @@ var Route$5 = createFileRoute("/")({
 								description: "Sur devis"
 							}]
 						},
-						founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" }
+						founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" },
+						sameAs: ["https://www.instagram.com/strongdiet_nutrition/"]
 					},
 					{
 						"@type": "Person",
@@ -757,11 +758,10 @@ var Route$5 = createFileRoute("/")({
 						},
 						worksFor: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" },
 						sameAs: [
-							"https://diamantini-nutrition.fr/",
+							"https://diamantini-nutrition.fr/valentin-diamantini/",
+							"https://www.linkedin.com/in/valentin-diamantini/",
 							"https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
-							"https://www.madietenligne.fr/annuaire/valentin-diamantini",
-							"https://www.instagram.com/strongdiet_nutrition/",
-							"https://www.linkedin.com/in/valentin-diamantini/"
+							"https://www.madietenligne.fr/annuaire/valentin-diamantini"
 						]
 					},
 					{
@@ -814,7 +814,7 @@ var faq = [
 		a: "Plus de 500 sportifs accompagnés, avec 8 ans d'expérience, des sportifs amateurs aux athlètes olympiques et de haut niveau."
 	}
 ];
-var $$splitComponentImporter$3 = () => import("./a-propos-CELTSOyC.mjs");
+var $$splitComponentImporter$3 = () => import("./a-propos-CIyM57at.mjs");
 var title$1 = "À propos de Valentin DIAMANTINI, diététicien du sport | STRONGDIET";
 var description$1 = "Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz : CREPS de Nancy, Grand INSEP, pôles France, athlètes olympiques, diplômes et RPPS.";
 var canonical = "https://www.strongdiet-nutrition.com/a-propos/";
@@ -914,7 +914,11 @@ var graph = {
 				"Perte de poids",
 				"Surpoids et obésité",
 				"Troubles digestifs",
-				"Marche athlétique"
+				"Marche athlétique",
+				"Nutrition de l'athlète féminine",
+				"Faible disponibilité énergétique",
+				"Nutrient timing",
+				"Protéines végétales et performance"
 			],
 			worksFor: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" },
 			subjectOf: {
@@ -923,11 +927,10 @@ var graph = {
 				url: "https://large.athle.fr/2026/10/22/colloque-antidopage-novembre-2026/"
 			},
 			sameAs: [
-				"https://diamantini-nutrition.fr/",
+				"https://diamantini-nutrition.fr/valentin-diamantini/",
+				"https://www.linkedin.com/in/valentin-diamantini/",
 				"https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
-				"https://www.madietenligne.fr/annuaire/valentin-diamantini",
-				"https://www.instagram.com/strongdiet_nutrition/",
-				"https://www.linkedin.com/in/valentin-diamantini/"
+				"https://www.madietenligne.fr/annuaire/valentin-diamantini"
 			]
 		},
 		{
@@ -944,7 +947,8 @@ var graph = {
 			"@id": "https://www.strongdiet-nutrition.com/#strongdiet",
 			name: "StrongDiet",
 			url: "https://www.strongdiet-nutrition.com/",
-			founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" }
+			founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" },
+			sameAs: ["https://www.instagram.com/strongdiet_nutrition/"]
 		},
 		{
 			"@type": "BreadcrumbList",
@@ -1016,7 +1020,7 @@ var Route$4 = createFileRoute("/a-propos")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$2 = () => import("./confidentialite-CmMson3W.mjs");
+var $$splitComponentImporter$2 = () => import("./confidentialite-DNAysp-f.mjs");
 var Route$3 = createFileRoute("/confidentialite")({
 	head: () => ({
 		meta: [
@@ -1068,7 +1072,7 @@ var Route$3 = createFileRoute("/confidentialite")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$2, "component")
 });
-var $$splitComponentImporter$1 = () => import("./contact-CrBKneas.mjs");
+var $$splitComponentImporter$1 = () => import("./contact-eUyuYZ7j.mjs");
 var Route$2 = createFileRoute("/contact")({
 	head: () => ({
 		meta: [
@@ -1139,7 +1143,7 @@ var Route$2 = createFileRoute("/contact")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./mentions-legales-CXZvfh6U.mjs");
+var $$splitComponentImporter = () => import("./mentions-legales-Cicfnvwi.mjs");
 var title = "Mentions légales | STRONGDIET";
 var description = "Mentions légales de StrongDiet, site édité par Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz.";
 var Route$1 = createFileRoute("/mentions-legales")({
@@ -1475,10 +1479,6 @@ var links = [
 		label: "Accueil"
 	},
 	{
-		href: "/a-propos/",
-		label: "À propos"
-	},
-	{
 		href: "/preparation-a2p/",
 		label: "Préparation nutritionnelle A2P"
 	},
@@ -1528,18 +1528,26 @@ function SiteFooter({ tone = "ink" }) {
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "RPPS 10007715815" })
 				]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", {
-				className: "flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-x-5 sm:gap-y-2",
-				children: [links.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-					href: item.href,
-					className: linkClass,
-					children: item.label
-				}, item.href)), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-					href: site.doctolibProfile,
-					target: "_blank",
-					rel: "noopener noreferrer",
-					className: linkClass,
-					children: "Prendre rendez-vous"
-				})]
+				className: "flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:gap-y-2",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+						href: "/a-propos/",
+						className: "inline-flex h-11 items-center justify-center rounded-pill bg-gold px-6 text-sm font-bold text-ink",
+						children: "À propos"
+					}),
+					links.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+						href: item.href,
+						className: linkClass,
+						children: item.label
+					}, item.href)),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+						href: site.doctolibProfile,
+						target: "_blank",
+						rel: "noopener noreferrer",
+						className: linkClass,
+						children: "Prendre rendez-vous"
+					})
+				]
 			})]
 		})
 	});
@@ -1557,8 +1565,7 @@ function Brand() {
 	})] });
 }
 function SiteHeader() {
-	const pathname = useRouterState({ select: (s) => s.location.pathname });
-	const onHome = pathname === "/";
+	const onHome = useRouterState({ select: (s) => s.location.pathname }) === "/";
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("header", {
 		className: "fixed inset-x-0 top-0 z-50 border-b border-black/10 bg-white text-ink",
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -1577,28 +1584,15 @@ function SiteHeader() {
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Brand, {})
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", {
 				className: "ml-auto flex shrink-0 items-center gap-2 sm:gap-5",
-				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-						href: "/a-propos/",
-						className: "text-xs font-medium text-ink sm:text-base",
-						style: pathname === "/a-propos" || pathname === "/a-propos/" ? {
-							textDecoration: "underline",
-							textDecorationColor: "#E10600",
-							textUnderlineOffset: "6px"
-						} : void 0,
-						children: "À propos"
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-						href: "/contact/",
-						className: "text-xs font-medium text-ink sm:text-base",
-						children: "Contact"
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-						href: "/#produits",
-						className: "inline-flex h-9 items-center rounded-full bg-gold px-2.5 text-[0.65rem] font-semibold text-ink sm:h-11 sm:px-5 sm:text-sm",
-						children: "Prendre rendez-vous"
-					})
-				]
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+					href: "/contact/",
+					className: "text-xs font-medium text-ink sm:text-base",
+					children: "Contact"
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+					href: "/#produits",
+					className: "inline-flex h-9 items-center rounded-full bg-gold px-2.5 text-[0.65rem] font-semibold text-ink sm:h-11 sm:px-5 sm:text-sm",
+					children: "Prendre rendez-vous"
+				})]
 			})]
 		})
 	});

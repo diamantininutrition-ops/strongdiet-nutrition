@@ -1,7 +1,7 @@
 import { i as __toESM } from "../_runtime.mjs";
 import { J as require_react, S as require_jsx_runtime, b as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { a as block2, c as block5, d as cn, i as block1, l as block7, m as BlockClose, n as SiteHeader, o as block3, r as SiteFooter, s as block4, u as site } from "./router-XtS2PCBJ.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-BgB0xjf6.js
+import { a as block2, c as block5, d as cn, i as block1, l as block7, m as BlockClose, n as SiteHeader, o as block3, r as SiteFooter, s as block4, u as site } from "./router-CgCXiI0V.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-B9tMjcai.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function AxisMark({ src, width, height }) {
@@ -401,24 +401,13 @@ function BlockAxis() {
 						className: "mx-auto max-w-3xl px-5 pb-8 pt-12 sm:px-8 sm:pb-10 sm:pt-16 lg:grid lg:max-w-none lg:grid-cols-[minmax(7rem,1fr)_minmax(0,52rem)_minmax(7rem,1fr)] lg:items-stretch lg:gap-10 lg:px-8 lg:pb-14 lg:pt-16",
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Bolt, {}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
-									className: "text-pretty text-center font-display text-xl font-semibold leading-snug tracking-tight text-ink-fg sm:text-2xl lg:text-[1.7rem] lg:font-bold",
-									children: block3.intro.lead
-								}),
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-									className: "mt-8 space-y-6 text-sm leading-relaxed text-ink-fg sm:text-base lg:mt-10 lg:space-y-7 lg:text-[1.05rem] lg:leading-relaxed",
-									children: block3.intro.paragraphs.map((paragraph) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: paragraph }, paragraph))
-								}),
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-									className: "mt-8 text-center",
-									children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
-										href: "/a-propos/",
-										className: "font-semibold text-ink underline underline-offset-4",
-										children: "Découvrir mon parcours"
-									})
-								})
-							] }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
+								className: "text-pretty text-center font-display text-xl font-semibold leading-snug tracking-tight text-ink-fg sm:text-2xl lg:text-[1.7rem] lg:font-bold",
+								children: block3.intro.lead
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+								className: "mt-8 space-y-6 text-sm leading-relaxed text-ink-fg sm:text-base lg:mt-10 lg:space-y-7 lg:text-[1.05rem] lg:leading-relaxed",
+								children: block3.intro.paragraphs.map((paragraph) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: paragraph }, paragraph))
+							})] }),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Bolt, { flip: true })
 						]
 					})

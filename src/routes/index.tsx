@@ -93,6 +93,7 @@ export const Route = createFileRoute("/")({
                 ],
               },
               founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" },
+              sameAs: ["https://www.instagram.com/strongdiet_nutrition/"],
             },
             {
               "@type": "Person",
@@ -124,11 +125,10 @@ export const Route = createFileRoute("/")({
               },
               worksFor: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" },
               sameAs: [
-                "https://diamantini-nutrition.fr/",
+                "https://diamantini-nutrition.fr/valentin-diamantini/",
+                "https://www.linkedin.com/in/valentin-diamantini/",
                 "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
                 "https://www.madietenligne.fr/annuaire/valentin-diamantini",
-                "https://www.instagram.com/strongdiet_nutrition/",
-                "https://www.linkedin.com/in/valentin-diamantini/",
               ],
             },
             {

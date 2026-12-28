@@ -38,8 +38,13 @@ jobs:
           VITE_PUBLIC_HOSTNAME: www.strongdiet-nutrition.com
           VITE_GROK_EXTENSIONS: "0"
 
-      - name: SPA fallback
-        run: cp .vercel/output/static/index.html .vercel/output/static/404.html
+      - name: Page 404
+        run: |
+          test -s .vercel/output/static/404.html
+          grep -q 'Page introuvable' .vercel/output/static/404.html
+          grep -q 'content="noindex"' .vercel/output/static/404.html
+          ! grep -q 'rel="canonical"' .vercel/output/static/404.html
+          ! cmp -s .vercel/output/static/index.html .vercel/output/static/404.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

@@ -10,11 +10,10 @@ const canonical = "https://www.strongdiet-nutrition.com/a-propos/";
 const updated = "2026-12-28";
 
 const sameAs = [
-  "https://diamantini-nutrition.fr/",
+  "https://diamantini-nutrition.fr/valentin-diamantini/",
+  "https://www.linkedin.com/in/valentin-diamantini/",
   "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
   "https://www.madietenligne.fr/annuaire/valentin-diamantini",
-  "https://www.instagram.com/strongdiet_nutrition/",
-  "https://www.linkedin.com/in/valentin-diamantini/",
 ];
 
 const faq = [
@@ -151,6 +150,7 @@ const graph = {
       name: "StrongDiet",
       url: "https://www.strongdiet-nutrition.com/",
       founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" },
+      sameAs: ["https://www.instagram.com/strongdiet_nutrition/"],
     },
     {
       "@type": "BreadcrumbList",
@@ -209,7 +209,7 @@ function AboutPage() {
                 <span>À propos</span>
               </nav>
               <h1>
-                <span className="ap-hero-name">Valentin</span>
+                <span className="ap-hero-name">Valentin </span>
                 <span className="ap-hero-name ap-red">DIAMANTINI</span>
                 <span className="sr-only">, </span>
                 <span className="ap-hero-role">diététicien-nutritionniste du sport</span>
@@ -962,7 +962,16 @@ function AboutPage() {
               Diamantini Nutrition, j'accompagne à Metz des patients en perte de poids, en surpoids et
               obésité, et pour des troubles digestifs, avec une expérience hospitalière en nutrition
               clinique. C'est la même personne, le même diplôme de diététicien et le même numéro RPPS
-              10007715815.
+              10007715815. Parcours hospitalier et diététique généraliste complet sur{" "}
+              <a
+                href="https://diamantini-nutrition.fr/valentin-diamantini/"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}
+              >
+                diamantini-nutrition.fr/valentin-diamantini/
+              </a>
+              .
             </p>
           </div>
         </section>

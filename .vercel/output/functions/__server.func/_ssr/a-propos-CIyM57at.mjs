@@ -1,6 +1,6 @@
 import { S as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
-import { f as faq, n as SiteHeader, p as updated, r as SiteFooter } from "./router-XtS2PCBJ.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/a-propos-CELTSOyC.js
+import { f as faq, n as SiteHeader, p as updated, r as SiteFooter } from "./router-CgCXiI0V.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/a-propos-CIyM57at.js
 var import_jsx_runtime = require_jsx_runtime();
 var booking = "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936";
 function AboutPage() {
@@ -32,7 +32,7 @@ function AboutPage() {
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h1", { children: [
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "ap-hero-name",
-									children: "Valentin"
+									children: "Valentin "
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "ap-hero-name ap-red",
@@ -352,10 +352,10 @@ function AboutPage() {
 						]
 					})
 				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("section", {
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", {
 					className: "ap-dark",
 					"aria-labelledby": "diplomes",
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "ap-wrap ap-dip-grid",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", {
@@ -430,7 +430,65 @@ function AboutPage() {
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: "Enseignant vacataire au BUT Diététique" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "IUT Nancy-Brabois." })]
 							})
 						] })]
-					})
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "ap-wrap ap-ce",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: "Formations continues internationales en nutrition du sport (GSSI / ASN)" }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "J'ai suivi des formations continues internationales en ligne en nutrition du sport, proposées par le Gatorade Sports Science Institute (GSSI) et l'American Society for Nutrition (ASN) :" }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("ul", { children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+									"GSSI (Gatorade Sports Science Institute) : Expert Panel Presentations en nutrition du sport (nutrient timing, carences chez l'athlète, athlète féminine, créatine et protéines de lactosérum). Lien :",
+									" ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+										href: "https://www.gssiweb.org/en/expert-panel/expert-panel-presentations/sports-nutrition",
+										target: "_blank",
+										rel: "noopener noreferrer",
+										children: "https://www.gssiweb.org/en/expert-panel/expert-panel-presentations/sports-nutrition"
+									})
+								] }),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+									"ASN / GSSI : Fueling for Performance : Optimizing Nutrition for Health & Athletic Success (faible disponibilité énergétique, régimes populaires, nutrition et hydratation de l'athlète féminine). Lien :",
+									" ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+										href: "https://discover.nutrition.org/content/fueling-performance-optimizing-nutrition-health-athletic-success-recording",
+										target: "_blank",
+										rel: "noopener noreferrer",
+										children: "https://discover.nutrition.org/content/fueling-performance-optimizing-nutrition-health-athletic-success-recording"
+									})
+								] }),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+									"ASN / GSSI : Plant-Based Nutrition and Human Performance (protéines végétales, physiologie musculaire, récupération et athlète féminine). Lien :",
+									" ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+										href: "https://discover.nutrition.org/content/sponsored-webinar-plant-based-nutrition-and-human-performance-evidence-application-and-0",
+										target: "_blank",
+										rel: "noopener noreferrer",
+										children: "https://discover.nutrition.org/content/sponsored-webinar-plant-based-nutrition-and-human-performance-evidence-application-and-0"
+									})
+								] }),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+									"ASN DiscoverNUTRITION : What's New in Dietary Protein? Optimal Intakes for Metabolic Health and Beyond (apports protéiques optimaux et santé métabolique). Lien :",
+									" ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+										href: "https://discover.nutrition.org/content/sponsored-satellite-program-whats-new-dietary-protein-optimal-intakes-metabolic-health-and",
+										target: "_blank",
+										rel: "noopener noreferrer",
+										children: "https://discover.nutrition.org/content/sponsored-satellite-program-whats-new-dietary-protein-optimal-intakes-metabolic-health-and"
+									})
+								] }),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+									"GSSI : The Female Athlete : Energy and Nutrition Issues (glucides, métabolisme énergétique et faible disponibilité énergétique chez la sportive). Lien :",
+									" ",
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+										href: "https://www.gssiweb.org/toolbox/continuing-education/coursecatalog?organization=&type=2&topic=Athlete+Health&order=",
+										target: "_blank",
+										rel: "noopener noreferrer",
+										children: "https://www.gssiweb.org/toolbox/continuing-education/coursecatalog?organization=&type=2&topic=Athlete+Health&order="
+									})
+								] })
+							] })
+						]
+					})]
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("section", {
 					className: "ap-light",
@@ -812,7 +870,21 @@ function AboutPage() {
 								className: "ap-rule",
 								"aria-hidden": "true"
 							}),
-							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "StrongDiet est mon activité dédiée à la nutrition du sport. En parallèle, sous Diamantini Nutrition, j'accompagne à Metz des patients en perte de poids, en surpoids et obésité, et pour des troubles digestifs, avec une expérience hospitalière en nutrition clinique. C'est la même personne, le même diplôme de diététicien et le même numéro RPPS 10007715815." })
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
+								"StrongDiet est mon activité dédiée à la nutrition du sport. En parallèle, sous Diamantini Nutrition, j'accompagne à Metz des patients en perte de poids, en surpoids et obésité, et pour des troubles digestifs, avec une expérience hospitalière en nutrition clinique. C'est la même personne, le même diplôme de diététicien et le même numéro RPPS 10007715815. Parcours hospitalier et diététique généraliste complet sur",
+								" ",
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", {
+									href: "https://diamantini-nutrition.fr/valentin-diamantini/",
+									target: "_blank",
+									rel: "noopener noreferrer",
+									style: {
+										textDecoration: "underline",
+										textUnderlineOffset: "3px"
+									},
+									children: "diamantini-nutrition.fr/valentin-diamantini/"
+								}),
+								"."
+							] })
 						]
 					})]
 				}),
