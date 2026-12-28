@@ -1,0 +1,848 @@
+.ap {
+  --ap-red: #e10600;
+  --ap-gold: #c9a227;
+  --ap-ink: #0a0a0a;
+  --ap-muted: #5c5c5c;
+  background: #fff;
+  color: var(--ap-ink);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.ap-wrap {
+  width: min(1360px, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+.ap h1,
+.ap h2,
+.ap h3 {
+  font-family: "Inter Tight", Inter, ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.ap-red {
+  color: var(--ap-red);
+}
+
+.ap-rule {
+  width: 4.25rem;
+  height: 4px;
+  margin: 1.1rem 0 1.35rem;
+  background: var(--ap-red);
+}
+
+.ap-lead {
+  max-width: 42rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.ap a {
+  color: inherit;
+}
+
+.ap-hero {
+  background: var(--ap-ink);
+  color: #fff;
+  padding: 6.5rem 0 3.5rem;
+}
+
+.ap-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 2rem;
+  color: #bdbdbd;
+  font-size: 0.92rem;
+}
+
+.ap-crumbs a {
+  text-decoration: none;
+}
+
+.ap-crumbs a:hover {
+  color: #fff;
+}
+
+.ap-hero-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: end;
+}
+
+.ap-hero-name {
+  display: block;
+  font-weight: 800;
+  font-size: clamp(3.3rem, 8vw, 6.6rem);
+  line-height: 0.88;
+}
+
+.ap-hero-role {
+  display: block;
+  margin-top: 1.15rem;
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2.5vw, 2.15rem);
+  line-height: 1.15;
+}
+
+.ap-chapo {
+  max-width: 40rem;
+  color: #ececec;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.ap-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+  margin-top: 1.75rem;
+  color: #d7d7d7;
+  font-size: 0.95rem;
+}
+
+.ap-meta span {
+  display: inline-flex;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.ap-pin {
+  color: var(--ap-red);
+}
+
+.ap-portrait-stage {
+  position: relative;
+  min-height: 22rem;
+}
+
+.ap-slash {
+  position: absolute;
+  top: 8%;
+  right: 0;
+  bottom: 0;
+  left: 18%;
+  background: var(--ap-red);
+  transform: skewX(-14deg);
+}
+
+.ap-portrait {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(100%, 28rem);
+  height: auto;
+  margin-left: auto;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+.ap-brief {
+  padding: 4.5rem 0;
+}
+
+.ap-brief-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.ap-kicker {
+  font-weight: 800;
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
+  line-height: 0.95;
+}
+
+.ap-stat {
+  margin-top: 1.5rem;
+  font-weight: 800;
+  font-size: clamp(3.2rem, 6vw, 4.6rem);
+  line-height: 0.9;
+}
+
+.ap-stat small {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.ap-dl {
+  margin: 0;
+}
+
+.ap-row {
+  display: grid;
+  gap: 0.25rem 1.5rem;
+  padding: 0.9rem 0;
+  border-top: 1px solid #e6e6e6;
+}
+
+.ap-row:last-child {
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.ap-row dt {
+  font-weight: 700;
+}
+
+.ap-row dd {
+  margin: 0;
+  color: #333;
+  line-height: 1.5;
+}
+
+.ap-dark {
+  background: var(--ap-ink);
+  color: #fff;
+  padding: 4.5rem 0;
+}
+
+.ap-xp-head,
+.ap-ref-grid,
+.ap-clinical,
+.ap-coach-grid,
+.ap-dip-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.ap-visual {
+  position: relative;
+  overflow: hidden;
+  min-height: 16rem;
+}
+
+.ap-visual img,
+.ap-discipline img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ap-visual-cut {
+  clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.ap-visual-cut::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  width: 10px;
+  background: var(--ap-red);
+  transform: skewX(-14deg);
+  transform-origin: top;
+}
+
+.ap-xp-list {
+  display: grid;
+  gap: 0;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ap-xp-list article {
+  padding: 1.35rem 0;
+  border-top: 1px solid rgb(255 255 255 / 0.16);
+}
+
+.ap-xp-list article:last-child {
+  border-bottom: 1px solid rgb(255 255 255 / 0.16);
+}
+
+.ap-index {
+  color: var(--ap-red);
+  font-family: "Inter Tight", Inter, sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+}
+
+.ap-xp-list h3,
+.ap-acc summary strong {
+  margin: 0.2rem 0 0.45rem;
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+}
+
+.ap-xp-list p,
+.ap-acc p,
+.ap-note {
+  color: #dedede;
+  line-height: 1.6;
+}
+
+.ap-light p,
+.ap-card p,
+.ap-faq p {
+  line-height: 1.6;
+}
+
+.ap-xp-list ul,
+.ap-dip-list,
+.ap-acc ul {
+  margin: 0.6rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.ap-xp-list li,
+.ap-acc li {
+  margin: 0.25rem 0;
+  line-height: 1.5;
+}
+
+.ap-light {
+  padding: 4.5rem 0;
+}
+
+.ap-center {
+  text-align: center;
+}
+
+.ap-center .ap-rule {
+  margin-inline: auto;
+}
+
+.ap-title {
+  font-weight: 800;
+  font-size: clamp(2rem, 4.4vw, 3.4rem);
+  line-height: 1.05;
+}
+
+.ap-coach-grid {
+  margin-top: 2.5rem;
+  text-align: left;
+}
+
+.ap-photo {
+  overflow: hidden;
+}
+
+.ap-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 34rem;
+  object-fit: cover;
+}
+
+.ap-acc {
+  border-top: 1px solid #e4e4e4;
+}
+
+.ap-acc:last-child {
+  border-bottom: 1px solid #e4e4e4;
+}
+
+.ap-acc summary {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ap-acc summary::-webkit-details-marker {
+  display: none;
+}
+
+.ap-acc summary small {
+  display: block;
+  color: #777;
+  font-family: Inter, sans-serif;
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+
+.ap-plus {
+  color: var(--ap-red);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.ap-plus-open {
+  display: none;
+}
+
+.ap-acc[open] .ap-plus-shut,
+.ap-faq details[open] .ap-plus-shut {
+  display: none;
+}
+
+.ap-acc[open] .ap-plus-open,
+.ap-faq details[open] .ap-plus-open {
+  display: inline;
+}
+
+.ap-acc[open] .ap-body {
+  padding: 0 0 1.1rem;
+  color: #333;
+}
+
+.ap-dark-acc {
+  border-color: rgb(255 255 255 / 0.16);
+}
+
+.ap-dip-grid {
+  align-items: start;
+}
+
+.ap-shield {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.ap-shield svg {
+  width: 2.4rem;
+  height: 2.4rem;
+  color: var(--ap-gold);
+}
+
+.ap-shield strong {
+  display: block;
+  font-family: "Inter Tight", Inter, sans-serif;
+  font-size: 1.15rem;
+}
+
+.ap-shield span,
+.ap-legal {
+  color: #cfcfcf;
+  font-size: 0.95rem;
+}
+
+.ap-legal {
+  margin-top: 1.5rem;
+}
+
+.ap-legal a,
+.ap-ext {
+  color: #fff;
+}
+
+.ap-dip-item {
+  padding: 1.05rem 0;
+  border-top: 1px solid rgb(255 255 255 / 0.16);
+}
+
+.ap-dip-item:last-child {
+  border-bottom: 1px solid rgb(255 255 255 / 0.16);
+}
+
+.ap-dip-item h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.ap-dip-item p {
+  margin: 0.3rem 0 0;
+  color: #c8c8c8;
+}
+
+.ap-ce {
+  margin-top: 2.75rem;
+}
+
+.ap-ce h3 {
+  margin: 0;
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+}
+
+.ap-ce p,
+.ap-ce li {
+  color: #c8c8c8;
+  line-height: 1.6;
+}
+
+.ap-ce p {
+  max-width: 52rem;
+  margin: 0.85rem 0 0;
+}
+
+.ap-ce ul {
+  margin: 1rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.ap-ce li {
+  margin: 0.75rem 0;
+}
+
+.ap-ce a {
+  color: #fff;
+  overflow-wrap: anywhere;
+  text-underline-offset: 3px;
+}
+
+.ap-badge {
+  margin-left: 0.55rem;
+  color: var(--ap-gold);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.ap-pillars {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 2.2rem;
+}
+
+.ap-pillar {
+  color: #fff;
+  text-align: center;
+}
+
+.ap-slab {
+  display: grid;
+  place-items: center;
+  min-height: 7.5rem;
+  margin-bottom: 0.9rem;
+  padding: 1rem;
+  background: var(--ap-red);
+  clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+  font-family: "Inter Tight", Inter, sans-serif;
+}
+
+.ap-slab strong {
+  display: block;
+  font-size: 1.35rem;
+}
+
+.ap-slab b {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.ap-slab-gold {
+  background: var(--ap-gold);
+  color: var(--ap-ink);
+}
+
+.ap-pillar p {
+  color: #444;
+}
+
+.ap-disciplines {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.ap-discipline {
+  position: relative;
+  min-height: 18rem;
+  overflow: hidden;
+  background: #111;
+}
+
+.ap-discipline figcaption {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  color: #fff;
+  font-family: "Inter Tight", Inter, sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.ap-discipline figcaption::before {
+  content: "";
+  display: block;
+  width: 2.2rem;
+  height: 3px;
+  margin-bottom: 0.45rem;
+  background: var(--ap-red);
+}
+
+.ap-offers {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.ap-card {
+  padding: 1.6rem;
+  border-radius: 1.25rem;
+}
+
+.ap-card-light {
+  background: #f4f4f6;
+}
+
+.ap-card-dark {
+  background: var(--ap-ink);
+  color: #fff;
+}
+
+.ap-card h3 {
+  margin: 0.8rem 0 0.35rem;
+  font-size: 1.7rem;
+}
+
+.ap-price {
+  margin: 1.2rem 0;
+  font-family: "Inter Tight", Inter, sans-serif;
+  font-weight: 800;
+  font-size: 2.3rem;
+}
+
+.ap-price span,
+.ap-card-light .ap-muted {
+  color: #555;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.ap-gold-word {
+  color: var(--ap-gold);
+}
+
+.ap-btn {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 3.25rem;
+  padding: 0.7rem 1.3rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ap a.ap-btn-dark {
+  background: var(--ap-ink);
+  color: #fff;
+}
+
+.ap a.ap-btn-gold {
+  background: var(--ap-gold);
+  color: var(--ap-ink);
+}
+
+.ap a.ap-btn-line {
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+.ap-place {
+  display: flex;
+  gap: 0.4rem;
+  justify-content: center;
+  margin-top: 1.4rem;
+  color: #333;
+}
+
+.ap-quotes {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2.4rem;
+  text-align: left;
+}
+
+.ap-quote {
+  margin: 0;
+}
+
+.ap-quote-mark {
+  color: var(--ap-red);
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.ap-quote p {
+  margin: 0.4rem 0 1rem;
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.ap-quote figcaption strong {
+  display: block;
+}
+
+.ap-quote figcaption span {
+  color: #bdbdbd;
+}
+
+.ap-ref a {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.95rem 0;
+  border-top: 1px solid #e6e6e6;
+  text-decoration: none;
+}
+
+.ap-ref a:last-child {
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.ap-ref a strong {
+  display: block;
+}
+
+.ap-ref a span {
+  color: #666;
+}
+
+.ap-ref a i {
+  color: var(--ap-red);
+  font-style: normal;
+  font-size: 1.2rem;
+}
+
+.ap-clinical {
+  overflow: hidden;
+  background: var(--ap-ink);
+  color: #fff;
+}
+
+.ap-clinical-copy {
+  padding: 2.5rem 0;
+}
+
+.ap-faq details {
+  border-top: 1px solid #e4e4e4;
+}
+
+.ap-faq details:last-child {
+  border-bottom: 1px solid #e4e4e4;
+}
+
+.ap-faq summary {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.15rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: "Inter Tight", Inter, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+}
+
+.ap-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.ap-faq p {
+  margin: 0 0 1.1rem;
+  color: #444;
+}
+
+.ap-cta {
+  position: relative;
+  overflow: hidden;
+  background: var(--ap-ink) url("/athlete.webp") right center / cover no-repeat;
+  color: #fff;
+}
+
+.ap-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0a0a0a 0%, rgb(10 10 10 / 0.92) 46%, rgb(10 10 10 / 0.28) 100%);
+}
+
+.ap-cta-inner {
+  position: relative;
+  padding: 4.5rem 0 3rem;
+}
+
+.ap-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.ap-ask {
+  display: inline-flex;
+  gap: 0.4rem;
+  margin-top: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.ap-sign {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  justify-content: space-between;
+  padding: 1rem 0 1.3rem;
+  border-top: 1px solid rgb(255 255 255 / 0.16);
+  color: #d0d0d0;
+  font-size: 0.92rem;
+}
+
+@media (min-width: 800px) {
+  .ap-brief-grid,
+  .ap-coach-grid,
+  .ap-dip-grid,
+  .ap-ref-grid,
+  .ap-quotes {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 3rem;
+  }
+
+  .ap-quotes {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ap-row {
+    grid-template-columns: 13rem 1fr;
+    align-items: baseline;
+  }
+
+  .ap-pillars,
+  .ap-disciplines,
+  .ap-offers {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ap-offers {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ap-clinical {
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: stretch;
+  }
+
+  .ap-clinical-copy {
+    padding: 4rem 6vw 4rem 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ap-hero {
+    padding-top: 7.5rem;
+  }
+
+  .ap-hero-grid,
+  .ap-xp-head {
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+  }
+
+  .ap-visual {
+    min-height: 28rem;
+  }
+}

@@ -146,10 +146,7 @@ export function BlockOffers() {
               />
               <path d="M14 3.8V8h4.1M8.2 12.2h7.6M8.2 15.6h7.6" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
             </svg>
-            <p className="font-display text-lg sm:text-xl">
-              Sur devis :{" "}
-              <span className="font-semibold text-gold">À partir de 307 €</span>
-            </p>
+            <p className="font-display text-lg sm:text-xl">Sur devis</p>
           </div>
           <a
             href="/preparation-a2p/"

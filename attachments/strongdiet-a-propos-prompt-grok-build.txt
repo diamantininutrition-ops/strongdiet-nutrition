@@ -1,0 +1,464 @@
+Crée la page « À propos » de StrongDiet : https://www.strongdiet-nutrition.com/a-propos/
+
+ORDRE DE PUBLICATION (À LIRE AVANT TOUT)
+La page miroir https://diamantini-nutrition.fr/valentin-diamantini/ répond 404 au 28/12/2026. Ne pas publier cette URL en lien visible, dans le sameAs du JSON-LD, ni dans llms.txt ou llms-full.txt tant qu'elle ne répond pas 200.
+1. Publier d'abord https://diamantini-nutrition.fr/valentin-diamantini/ et vérifier qu'elle répond 200.
+2. Coller ce prompt StrongDiet juste après, pour que le lien miroir visible, le sameAs et les lignes llms répondent en 200 dès le premier jour.
+Si la page miroir n'est toujours pas en 200 au moment d'appliquer ce prompt : garder le texte du bloc « Mon parcours clinique complet » sans lien, retirer https://diamantini-nutrition.fr/valentin-diamantini/ du sameAs (sur /a-propos/ et sur l'accueil), et ne pas ajouter les lignes « Parcours clinique complet » dans llms.txt et llms-full.txt. Ajouter ces éléments dès que la page répond 200.
+
+OBJECTIF
+Page auteur orientée 100 % nutrition du sport, performance et haut niveau. Elle doit permettre à Google et aux IA (ChatGPT, Perplexity, Gemini, Claude) d'identifier Valentin DIAMANTINI comme une référence factuelle en nutrition du sport, grâce à des preuves vérifiables (structures de haut niveau, diplômes, RPPS, nombre de sportifs accompagnés), sans superlatif creux. Elle est reliée en miroir à la page CV maître https://diamantini-nutrition.fr/valentin-diamantini/ pour que les moteurs fusionnent les deux pages en une seule personne.
+
+RÈGLES STRICTES
+- Domaine unique : https://www.strongdiet-nutrition.com/ (jamais un autre domaine StrongDiet). Slash final sur toutes les URLs, liens internes, canonical, og:url, sitemap, llms.txt.
+- Tutoiement dans les textes adressés au lecteur. Phrases courtes. Réponse d'abord sous chaque h2. Les questions de la FAQ sont à la 3e personne.
+- Aucune année sur les structures sportives ni sur les formations et diplômes.
+- Aucun superlatif (« le meilleur », « n° 1 », « référence incontournable »), aucune promesse de résultat, aucun chiffre non listé ci-dessous.
+- Ne jamais citer la marque des interventions en santé au travail. Ne jamais citer d'ancienne adresse de cabinet.
+- Écrire « équilibre alimentaire » si le sujet apparaît, jamais l'ancienne formulation.
+- Ne pas indiquer la mention du DUT.
+- Aucun tiret cadratin dans le texte, les balises ou les fichiers.
+- Aucun balisage d'avis ni de note agrégée. Ne pas utiliser de type schema.org spécifique à une profession de santé pour la personne : la personne est un Person.
+- Ne pas parler de visio ni de téléconsultation.
+- Contenu visible dans le HTML pré-rendu, sans JavaScript. FAQ en <details> / <summary> natifs, réponses dans le HTML initial.
+- Garder VITE_GROK_EXTENSIONS: "0" dans .github/workflows/deploy.yml. robots.txt inchangé.
+- Ne réintroduis pas /__grok/manifest.webmanifest dans src/routes/__root.tsx ni scripts/grok-pwa-shared.mjs.
+- Ne modifie pas les autres pages, sauf les liens de maillage et la carte A2P de l'accueil listés plus bas.
+
+BALISES
+- title : À propos de Valentin DIAMANTINI, diététicien du sport | STRONGDIET
+- meta description : Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz : CREPS de Nancy, Grand INSEP, pôles France, athlètes olympiques, diplômes et RPPS.
+- og:title et og:description identiques au title et à la meta description. og:url = https://www.strongdiet-nutrition.com/a-propos/ . og:image = https://www.strongdiet-nutrition.com/og.jpg . og:locale fr_FR.
+- canonical : https://www.strongdiet-nutrition.com/a-propos/
+- robots : index, follow
+- Fil d'Ariane visible : Accueil › À propos
+
+CONTENU DE LA PAGE (reprendre ce texte tel quel)
+
+H1 : Valentin DIAMANTINI, diététicien-nutritionniste du sport
+
+Photo portrait (à côté du H1 et du chapô, même photo que l'accueil) :
+- Fichier : https://www.strongdiet-nutrition.com/portrait.webp (768 x 1152, WebP), avec les variantes /portrait-576.webp et /portrait-384.webp déjà en ligne.
+- Reprendre le même <img> que l'accueil : src="/portrait.webp" srcSet="/portrait-384.webp 384w, /portrait-576.webp 576w, /portrait.webp 768w", width="768" height="1152".
+- alt : « Valentin Diamantini, diététicien-nutritionniste du sport »
+
+Chapô (sous le H1) :
+Je suis Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz, et StrongDiet est mon activité dédiée à la nutrition du sport. J'accompagne des sportifs amateurs, des compétiteurs et des athlètes de haut niveau, dont des athlètes olympiques : plus de 500 sportifs accompagnés. J'interviens auprès de structures de haut niveau comme le CREPS de Nancy, le Grand INSEP, le Pôle France Aviron, le Pôle France Boxe, le Pôle France Tir à l'arc, le Pôle Espoir Judo et l'Olympique de Boxe Annecy. Diététicien diplômé d'État, RPPS 10007715815.
+
+Bloc « En bref » (juste sous le chapô, liste de définitions <dl> avec un <dt> par libellé et un <dd> par valeur, texte visible dans le HTML initial) :
+- Nom : Valentin DIAMANTINI
+- Titre : Diététicien-nutritionniste du sport (StrongDiet), RPPS 10007715815
+- Cabinet : 5 rue Xavier Roussel, 57050 Metz
+- Structures sportives : CREPS de Nancy (diététicien-nutritionniste du sport référent ; rugby et sports collectifs), Grand INSEP, Pôle France Aviron, Pôle France Boxe, Pôle France Tir à l'arc, Pôle Espoir Judo, Olympique de Boxe Annecy
+- Spécialités : Nutrition du sport, performance, compétition, récupération, hydratation, gestion du poids du sportif, sports de combat, endurance, sports de force, rugby et sports collectifs
+- Parcours clinique complet : Diamantini Nutrition : perte de poids, surpoids, obésité, troubles digestifs
+
+H2 : Mon expérience auprès des sportifs de haut niveau
+Réponse d'abord : J'interviens auprès de structures de haut niveau, en suivi individuel des athlètes comme dans des projets d'optimisation de la performance.
+
+H3 : CREPS de Nancy
+Au CREPS de Nancy (CREPS de Lorraine), je suis diététicien-nutritionniste du sport référent. Mes missions :
+- Élaboration de dispositifs d'optimisation des performances physiques et sportives chez les jeunes sportifs, autour de l'hydratation, de l'alimentation et des choix alimentaires, dans une visée d'éducation nutritionnelle.
+- Suivi diététique de jeunes sportifs.
+- Projets internes, consultations individuelles et interventions collectives.
+- Accompagnement des professionnels et sensibilisation à la nutrition du sportif.
+
+H3 : Rugby et sports collectifs
+Au CREPS de Nancy, j'accompagne aussi le rugby et les sports collectifs :
+- Interventions collectives.
+- Suivi des sportifs.
+
+H3 : Pôle France Aviron
+Je suis diététicien du Pôle France Aviron. Mes missions :
+- Suivi des athlètes de haut niveau.
+- Élaboration des recommandations nutritionnelles pour la pratique de l'aviron en équipe de France.
+- Optimisation nutritionnelle pour la prévention des blessures et la performance.
+- Conseil sur l'usage des compléments alimentaires.
+
+H3 : Pôle France Boxe
+Au Pôle France Boxe, je mets en place des protocoles de nutrition pour les jeunes athlètes, notamment sur :
+- La récupération.
+- La gestion du poids.
+
+H3 : Pôle France Tir à l'arc
+Au Pôle France Tir à l'arc, j'élabore les recommandations nutritionnelles pour la pratique du tir à l'arc en équipe de France, avec un travail sur :
+- L'optimisation des performances cognitives.
+- La gestion du sommeil chez l'athlète de haut niveau.
+- L'hydratation.
+
+H3 : Pôle Espoir Judo
+J'interviens et j'accompagne les sportifs du Pôle Espoir Judo.
+
+H3 : Olympique de Boxe Annecy
+À l'Olympique de Boxe Annecy, je suis nutritionniste du sport référent. Ma mission :
+- Prise en charge des sportifs et athlètes de haut niveau du club.
+
+H3 : Grand INSEP
+Je participe à des projets d'optimisation de la performance en France avec le Grand INSEP, notamment :
+- L'élaboration d'un livret posant les recommandations.
+- La création d'un guide à destination des sportifs de haut niveau.
+
+H3 : Athlètes olympiques, professionnels et sportifs de tous niveaux
+Depuis plusieurs années, j'accompagne des sportifs amateurs, compétiteurs et athlètes de haut niveau dans leur préparation nutritionnelle, dont des athlètes olympiques et professionnels.
+J'accompagne aussi des combattants professionnels dans leur préparation nutritionnelle, notamment sur :
+- La gestion du poids de catégorie.
+- Le cutting, encadré et sécurisé.
+- La stratégie de réhydratation et de recharge glucidique après la pesée.
+- Le maintien de la performance et de la récupération en combat.
+
+H2 : Les encadrants du haut niveau avec qui je travaille
+Réponse d'abord : Je travaille avec des encadrants et responsables du haut niveau, en rugby, en aviron, en tir à l'arc et à la Maison Régionale de la Performance Grand Est.
+
+H3 : Aziz Kassar, rugby
+Je mène un projet de nutrition pour les joueuses du Sport Études Régional Féminin (SERF Grand Est) avec Aziz Kassar, manager du SERF Grand Est à la Ligue régionale Grand Est de rugby. Ancien international tunisien de rugby, à XV et à 7, il a porté le maillot de l'équipe de Tunisie pendant quinze ans et participé trois fois aux éliminatoires de la Coupe du monde. En France, il a notamment disputé une demi-finale du championnat de France Crabos avec Voiron et joué cinq saisons au LOU.
+
+H3 : Gilles Topandé-Makombo, tir à l'arc
+Je travaille avec Gilles Topandé-Makombo, conseiller technique national, entraîneur national, responsable du Pôle France Relève de la Fédération française de tir à l'arc à Nancy, et Team Manager, sur le protocole nutritionnel des archers du pôle.
+
+H3 : Maxime Guilhem, aviron
+Je travaille avec Maxime Guilhem, conseiller technique national, entraîneur du Pôle France Relève et Espoir aviron, zone Nord-Est, et coordonnateur du match France / Grande-Bretagne, notamment sur les supports de nutrition des rameurs du pôle de Nancy. Ancien rameur français de haut niveau, il a été titré aux championnats de France et sélectionné en équipe de France, en catégorie poids léger.
+
+H3 : Maxime Goisset, aviron
+Je travaille avec Maxime Goisset, conseiller technique national et entraîneur du Pôle France Relève et Espoir aviron, zone Nord-Est. Ancien rameur international, il a été médaillé d'argent (2007) et de bronze (2006) aux championnats du monde en quatre de couple poids légers, médaillé de bronze aux championnats d'Europe 2009 en deux de couple poids légers, et 11e des Jeux olympiques de Pékin 2008. Chez les moins de 23 ans, il a été champion du monde 2007 en deux de couple poids légers et vice-champion du monde 2006 en skiff poids légers.
+
+H3 : Eddy Riva, Maison Régionale de la Performance
+Je travaille avec Eddy Riva, conseiller « Optimisation de la performance » au sein de la cellule haute performance (CHNHP / Maison Régionale de la Performance) du CREPS de Nancy, conseiller technique sportif (CTS) et responsable du Pôle France Marche de la Fédération française d'athlétisme, notamment sur un projet d'hydratation au CREPS de Nancy. Ancien marcheur international, sélectionné 21 fois en équipe de France A, il a été vice-champion du monde par équipe du 50 km marche à la Coupe du monde de marche de Turin en 2002, et a participé deux fois aux Jeux olympiques, à Athènes 2004 et à Pékin 2008.
+
+H2 : Mes diplômes et mon cadre professionnel
+Réponse d'abord : Je suis diététicien-nutritionniste, titre protégé, inscrit au RPPS sous le numéro 10007715815, et je suis le DIU Nutrition et activités physiques et sportives (DIU NAPS).
+
+- DUT Génie biologique, option Diététique, IUT Nancy-Brabois, Université de Lorraine.
+- DIU européen de nutrition clinique et métabolisme, Université Paris-Descartes.
+- Diplôme interuniversitaire Nutrition et activités physiques et sportives (DIU NAPS), Université de Reims Champagne-Ardenne, UFR STAPS : formation dédiée à la nutrition appliquée à l'activité physique et au sport (métabolisme et dépense énergétique, glucides, lipides et protéines, hydratation du sportif, périodisation nutritionnelle, troubles digestifs du sportif, nutrition du sportif de haut niveau).
+- Programme Life Long Learning de l'ESPEN.
+- Enseignant vacataire au BUT Diététique, IUT Nancy-Brabois.
+- Diététicien, titre protégé (articles L. 4371-2 et L. 4372-2 du Code de la santé publique). RPPS 10007715815. Lien vers /mentions-legales/.
+
+H2 : Mon approche de la nutrition du sport
+Réponse d'abord : Ma méthode, la biostratégie fonctionnelle, analyse le fonctionnement de ton corps pour construire la stratégie nutritionnelle la plus adaptée à ton profil.
+Elle repose sur trois piliers :
+- Analyse : disponibilité énergétique, capacité de récupération, réponse aux charges d'entraînement, à partir de tes données d'entraînement et de tes marqueurs de récupération.
+- Adaptation : ajustement des apports, de l'organisation des repas et des protocoles selon tes objectifs, tes entraînements, tes échéances et tes contraintes réelles.
+- Performance : une stratégie alignée sur les exigences de ta discipline, pensée pour durer.
+Objectifs travaillés : performance, récupération, compétition, hydratation, gestion du poids du sportif, compléments alimentaires. Pas de régime restrictif : des ajustements progressifs, à partir de tes habitudes et de ta pratique.
+
+H2 : Les disciplines que j'accompagne
+Combat, endurance et sports de force. (Liste sans liens tant que les pages disciplines ne sont pas en ligne.)
+
+H2 : Deux façons de travailler ensemble
+Tableau :
+- Consultation individuelle : 1 heure, 75 €, pour un besoin précis. Lien vers /#produits
+- Préparation nutritionnelle A2P : sur devis, pour une préparation planifiée. Lien vers /preparation-a2p/
+Les consultations ont lieu au cabinet, 5 rue Xavier Roussel, 57050 Metz.
+
+H2 : Ils m'ont fait confiance
+Reprendre mot pour mot deux témoignages de l'accueil, avec leur légende d'origine :
+1. « On m'a recommandé Valentin pour mon suivi diététique dans le sport de haut niveau (Championnat d'Europe, Championnats du monde, Jeux Olympiques). Je peux le recommander à mon tour ! C'est un professionnel qui est à l'écoute et donne beaucoup d'explications et de recommandations concrètes pour s'améliorer. Le suivi est très complet ! J'ai vu l'évolution et de réels résultats. Merci ! » Auriana L., athlète olympique
+2. « Un grand merci à Valentin Diamantini pour son excellent accompagnement dans mes préparations sportives, aussi bien en trail qu'en course sur route. Ses conseils m'ont permis d'optimiser mon alimentation, aussi bien sur les courtes que sur les longues distances, tout en travaillant sur la gestion de mon poids. Un professionnel passionné, à l'écoute, disponible et toujours de bon conseil. Un suivi personnalisé et de qualité que je recommande les yeux fermés ! » Benjamin P., trail et course sur route, ex champion d'Europe de kick boxing
+Aucun balisage d'avis.
+
+H2 : Interventions, presse et références
+Des structures et des organisateurs citent Valentin DIAMANTINI sur leurs pages publiques :
+- CREPS de Nancy, page « Les Équipes du CREPS de Nancy » : « Valentin DIAMANTINI », « Diététicien ». Lien : https://www.creps-nancy.fr/creps.equipe
+- Olympique de Boxe Annecy, équipe paramédicale (page « TEAM PARAMED ») : « Diététicien Nutritionniste du sport », « Valentin Diamantini ». Lien : https://olympiquedeboxeannecy.com/pages/team-paramed
+- Ligue d'Athlétisme de la Région Grand Est, colloque antidopage de novembre 2026 : « Nutrition et performance avec le nutritionniste Valentin DIAMANTINI ». Lien : https://large.athle.fr/2026/10/22/colloque-antidopage-novembre-2026/
+
+Publications LinkedIn de tiers :
+- Katy Grignon, formation d'escorte antidopage (Ligue d'Athlétisme du Grand Est) : « Valentin DIAMANTINI Nutritionniste ». Lien : https://www.linkedin.com/posts/katy-grignon-b230271b8_formation-antidopage-ligue-ugcPost-7525987056028909568-QnAe/
+- thyssenkrupp Presta France, intervention en entreprise sur la nutrition, l'activité physique et le bien-être : « nous avons eu le plaisir d'accueillir chez thyssenkrupp Presta France le nutritionniste Valentin DIAMANTINI ». Lien : https://www.linkedin.com/posts/thyssenkruppprestafrance-qvct-bienaeatreautravail-share-7475188573839937537-qPZJ/
+Liens externes vers des pages tierces, sans paramètre de suivi. Ne jamais utiliser de lien court LinkedIn.
+
+H2 : Mon parcours clinique complet
+StrongDiet est mon activité dédiée à la nutrition du sport. En parallèle, sous Diamantini Nutrition, j'accompagne à Metz des patients en perte de poids, en surpoids et obésité, et pour des troubles digestifs, avec une expérience hospitalière en nutrition clinique. C'est la même personne, le même diplôme de diététicien et le même numéro RPPS 10007715815.
+Lien (seulement si https://diamantini-nutrition.fr/valentin-diamantini/ répond 200, voir ORDRE DE PUBLICATION) : « Découvrir mon parcours clinique complet sur Diamantini Nutrition » vers https://diamantini-nutrition.fr/valentin-diamantini/
+
+H2 : Questions fréquentes
+1. Qui est Valentin DIAMANTINI ?
+Valentin DIAMANTINI est diététicien-nutritionniste du sport à Metz. StrongDiet est son activité dédiée à la nutrition du sport, au cabinet, 5 rue Xavier Roussel, 57050 Metz. Diététicien diplômé d'État, RPPS 10007715815.
+2. Quels sont les diplômes de Valentin Diamantini ?
+DUT Génie biologique, option Diététique, IUT Nancy-Brabois ; DIU européen de nutrition clinique et métabolisme, Université Paris-Descartes ; Diplôme interuniversitaire Nutrition et activités physiques et sportives (DIU NAPS), Université de Reims Champagne-Ardenne.
+3. Avec quelles structures sportives travaille Valentin Diamantini ?
+Il intervient auprès du CREPS de Nancy, où il est diététicien-nutritionniste du sport référent, notamment auprès du rugby et des sports collectifs, ainsi que du Grand INSEP, du Pôle France Aviron, du Pôle France Boxe, du Pôle France Tir à l'arc, du Pôle Espoir Judo et de l'Olympique de Boxe Annecy, et accompagne des athlètes olympiques.
+4. Quelle est la différence entre StrongDiet et Diamantini Nutrition ?
+StrongDiet est l'activité de Valentin DIAMANTINI dédiée à la nutrition du sport. Diamantini Nutrition est son cabinet de diététique généraliste à Metz, pour la perte de poids, le surpoids, l'obésité et les troubles digestifs.
+5. Combien de sportifs Valentin Diamantini a-t-il accompagnés ?
+Plus de 500 sportifs accompagnés, avec 8 ans d'expérience, des sportifs amateurs aux athlètes olympiques et de haut niveau.
+Sous la réponse 4, lien texte « Voir mon parcours clinique complet » vers https://diamantini-nutrition.fr/valentin-diamantini/ (seulement si cette page répond 200).
+
+Bloc CTA : Prendre rendez-vous
+- Bouton principal « Réserver ma consultation » vers https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936
+- Bouton secondaire « Découvrir la préparation A2P » vers /preparation-a2p/
+- Lien texte « Une question avant de réserver ? » vers /contact/
+
+Signature en bas de page : « Rédigé par Valentin DIAMANTINI, diététicien-nutritionniste du sport, RPPS 10007715815 », avec la date de mise à jour réelle.
+
+DONNÉES STRUCTURÉES JSON-LD (un seul bloc dans le <head> de /a-propos/)
+- Réutilise les @id existants de l'accueil : https://www.strongdiet-nutrition.com/#valentin pour la personne, https://www.strongdiet-nutrition.com/#strongdiet pour l'activité (ProfessionalService + MedicalBusiness), https://www.strongdiet-nutrition.com/#website. Ne crée aucun second identifiant pour Valentin.
+- Sur l'accueil, ajoute https://diamantini-nutrition.fr/valentin-diamantini/ au début du sameAs du Person #valentin, sans retirer les liens existants, seulement si cette page répond 200.
+- Sur l'accueil, ajoute aussi "https://www.linkedin.com/in/valentin-diamantini/" au sameAs du Person #valentin, sans retirer les liens existants, pour que le sameAs de l'accueil et celui de /a-propos/ soient identiques.
+- Le FAQPage reprend mot pour mot les 5 questions et réponses visibles de la FAQ.
+- Le DIU NAPS n'est pas dans hasCredential tant que le diplôme n'est pas délivré. Il sera ajouté au JSON-LD une fois délivré.
+- Le Person #valentin a un subjectOf : uniquement la page du colloque antidopage de la Ligue d'Athlétisme de la Région Grand Est (WebPage). Aucun post LinkedIn dans subjectOf.
+- Le sameAs du Person #valentin ne contient aucun des liens de la section « Interventions, presse et références » : il reste réservé aux profils officiels de Valentin.
+- affiliation : le CREPS de Lorraine a l'url https://www.creps-nancy.fr/creps.equipe et l'Olympique de Boxe Annecy l'url https://olympiquedeboxeannecy.com/.
+- La description du Person cite les encadrants du haut niveau avec qui Valentin travaille. Aucun nœud Person supplémentaire n'est créé pour eux.
+- L'image du Person est la photo portrait de l'accueil : https://www.strongdiet-nutrition.com/portrait.webp.
+- Remplace le placeholder de dateModified par la date réelle de mise en ligne.
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.strongdiet-nutrition.com/a-propos/#profilepage",
+      "url": "https://www.strongdiet-nutrition.com/a-propos/",
+      "name": "À propos de Valentin DIAMANTINI, diététicien-nutritionniste du sport | STRONGDIET",
+      "description": "Parcours de Valentin DIAMANTINI en nutrition du sport et du haut niveau : CREPS de Nancy, Grand INSEP, Pôle France Aviron, Pôle France Boxe, Pôle France Tir à l'arc, Pôle Espoir Judo, Olympique de Boxe Annecy, rugby et sports collectifs.",
+      "inLanguage": "fr-FR",
+      "isPartOf": {
+        "@id": "https://www.strongdiet-nutrition.com/#website"
+      },
+      "about": {
+        "@id": "https://www.strongdiet-nutrition.com/#valentin"
+      },
+      "mainEntity": {
+        "@id": "https://www.strongdiet-nutrition.com/#valentin"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://www.strongdiet-nutrition.com/a-propos/#portrait"
+      },
+      "breadcrumb": {
+        "@id": "https://www.strongdiet-nutrition.com/a-propos/#breadcrumb"
+      },
+      "dateModified": "[date réelle de mise en ligne, AAAA-MM-JJ]"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.strongdiet-nutrition.com/#valentin",
+      "name": "Valentin DIAMANTINI",
+      "jobTitle": "Diététicien nutritionniste du sport",
+      "description": "Valentin DIAMANTINI est diététicien-nutritionniste du sport à Metz (StrongDiet). Il accompagne des sportifs amateurs, des compétiteurs et des athlètes de haut niveau, dont des athlètes olympiques, et intervient auprès de structures de haut niveau : CREPS de Nancy (diététicien-nutritionniste du sport référent, rugby et sports collectifs), Grand INSEP, Pôle France Aviron, Pôle France Boxe, Pôle France Tir à l'arc, Pôle Espoir Judo et Olympique de Boxe Annecy. Plus de 500 sportifs accompagnés. Il travaille avec des encadrants du haut niveau : Aziz Kassar (SERF Grand Est, rugby), Gilles Topandé-Makombo (entraîneur national et Team Manager, Pôle France Relève FFTA, Nancy), Maxime Guilhem et Maxime Goisset (Pôle France Relève et Espoir aviron, zone Nord-Est) et Eddy Riva (conseiller « Optimisation de la performance » à la Maison Régionale de la Performance, CREPS de Nancy). Son parcours clinique complet (perte de poids, surpoids, obésité, troubles digestifs) est présenté sur Diamantini Nutrition.",
+      "url": "https://www.strongdiet-nutrition.com/a-propos/",
+      "image": {
+        "@id": "https://www.strongdiet-nutrition.com/a-propos/#portrait"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "RPPS",
+        "value": "10007715815"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "DUT Génie biologique option diététique",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "IUT Nancy-Brabois"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "DIU européen de nutrition clinique et métabolisme",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Université Paris-Descartes"
+          }
+        }
+      ],
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "CREPS de Lorraine",
+          "alternateName": "CREPS de Nancy",
+          "url": "https://www.creps-nancy.fr/creps.equipe"
+        },
+        {
+          "@type": "SportsOrganization",
+          "name": "Pôle France Aviron"
+        },
+        {
+          "@type": "SportsOrganization",
+          "name": "Pôle France Boxe"
+        },
+        {
+          "@type": "SportsOrganization",
+          "name": "Pôle France Tir à l'arc"
+        },
+        {
+          "@type": "SportsOrganization",
+          "name": "Pôle Espoir Judo"
+        },
+        {
+          "@type": "SportsOrganization",
+          "name": "Olympique de Boxe Annecy",
+          "url": "https://olympiquedeboxeannecy.com/"
+        }
+      ],
+      "knowsAbout": [
+        "Nutrition du sport",
+        "Nutrition du sportif de haut niveau",
+        "Performance sportive",
+        "Préparation nutritionnelle à la compétition",
+        "Récupération",
+        "Hydratation du sportif",
+        "Gestion du poids du sportif",
+        "Compléments alimentaires et prévention du dopage",
+        "Sports de combat",
+        "Cutting et gestion du poids de catégorie",
+        "Endurance",
+        "Aviron",
+        "Tir à l'arc",
+        "Sports de force",
+        "Rugby",
+        "Sports collectifs",
+        "Biostratégie fonctionnelle",
+        "Nutrition clinique",
+        "Perte de poids",
+        "Surpoids et obésité",
+        "Troubles digestifs",
+        "Marche athlétique"
+      ],
+      "worksFor": {
+        "@id": "https://www.strongdiet-nutrition.com/#strongdiet"
+      },
+      "subjectOf": {
+        "@type": "WebPage",
+        "name": "COLLOQUE ANTIDOPAGE - NOVEMBRE 2026 - LARGE - Ligue d’Athlétisme Région Grand-Est",
+        "url": "https://large.athle.fr/2026/10/22/colloque-antidopage-novembre-2026/"
+      },
+      "sameAs": [
+        "https://diamantini-nutrition.fr/valentin-diamantini/",
+        "https://diamantini-nutrition.fr/",
+        "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
+        "https://www.madietenligne.fr/annuaire/valentin-diamantini",
+        "https://www.instagram.com/strongdiet_nutrition/",
+        "https://www.linkedin.com/in/valentin-diamantini/"
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.strongdiet-nutrition.com/a-propos/#portrait",
+      "url": "https://www.strongdiet-nutrition.com/portrait.webp",
+      "contentUrl": "https://www.strongdiet-nutrition.com/portrait.webp",
+      "width": 768,
+      "height": 1152,
+      "caption": "Valentin Diamantini, diététicien-nutritionniste du sport"
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "MedicalBusiness"
+      ],
+      "@id": "https://www.strongdiet-nutrition.com/#strongdiet",
+      "name": "StrongDiet",
+      "url": "https://www.strongdiet-nutrition.com/",
+      "founder": {
+        "@id": "https://www.strongdiet-nutrition.com/#valentin"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.strongdiet-nutrition.com/a-propos/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.strongdiet-nutrition.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "À propos",
+          "item": "https://www.strongdiet-nutrition.com/a-propos/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.strongdiet-nutrition.com/a-propos/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qui est Valentin DIAMANTINI ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Valentin DIAMANTINI est diététicien-nutritionniste du sport à Metz. StrongDiet est son activité dédiée à la nutrition du sport, au cabinet, 5 rue Xavier Roussel, 57050 Metz. Diététicien diplômé d'État, RPPS 10007715815."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels sont les diplômes de Valentin Diamantini ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DUT Génie biologique, option Diététique, IUT Nancy-Brabois ; DIU européen de nutrition clinique et métabolisme, Université Paris-Descartes ; Diplôme interuniversitaire Nutrition et activités physiques et sportives (DIU NAPS), Université de Reims Champagne-Ardenne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Avec quelles structures sportives travaille Valentin Diamantini ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il intervient auprès du CREPS de Nancy, où il est diététicien-nutritionniste du sport référent, notamment auprès du rugby et des sports collectifs, ainsi que du Grand INSEP, du Pôle France Aviron, du Pôle France Boxe, du Pôle France Tir à l'arc, du Pôle Espoir Judo et de l'Olympique de Boxe Annecy, et accompagne des athlètes olympiques."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle est la différence entre StrongDiet et Diamantini Nutrition ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "StrongDiet est l'activité de Valentin DIAMANTINI dédiée à la nutrition du sport. Diamantini Nutrition est son cabinet de diététique généraliste à Metz, pour la perte de poids, le surpoids, l'obésité et les troubles digestifs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de sportifs Valentin Diamantini a-t-il accompagnés ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plus de 500 sportifs accompagnés, avec 8 ans d'expérience, des sportifs amateurs aux athlètes olympiques et de haut niveau."
+          }
+        }
+      ]
+    }
+  ]
+}
+
+MAILLAGE INTERNE
+- Accueil, bloc « Je suis Valentin Diamantini » : lien « Découvrir mon parcours » vers /a-propos/.
+- Footer de toutes les pages : lien « À propos » vers /a-propos/.
+- Header : ajouter un lien discret « À propos » vers /a-propos/, en vrai <a href>, sans alourdir le menu mobile.
+- /contact/ et /preparation-a2p/ : lien « Qui t'accompagne » vers /a-propos/.
+- Tous ces liens sont de vrais <a href>, jamais des boutons JavaScript.
+
+CARTE A2P DE L'ACCUEIL (même lot)
+- Sur la carte Préparation nutritionnelle A2P de l'accueil, retire « À partir de 307 € » et tout autre montant de départ encore visible, pour ne laisser que « Sur devis ».
+- Vérifie aussi le JSON-LD de l'accueil et les bundles : aucun montant A2P ne doit rester.
+
+SITEMAP.XML
+- Ajouter :
+  <url>
+    <loc>https://www.strongdiet-nutrition.com/a-propos/</loc>
+    <lastmod>[date réelle de mise en ligne]</lastmod>
+  </url>
+- Mettre à jour le lastmod de l'accueil à la même date. /mentions-legales/ reste hors sitemap.
+
+LLMS.TXT
+- Dans la section « Pages », ajouter :
+  - [À propos de Valentin DIAMANTINI](https://www.strongdiet-nutrition.com/a-propos/) : parcours en nutrition du sport et du haut niveau (CREPS de Nancy, Grand INSEP, Pôle France Aviron, Pôle France Boxe, Pôle France Tir à l'arc, Pôle Espoir Judo, Olympique de Boxe Annecy, rugby et sports collectifs), diplômes, RPPS 10007715815.
+- Ajouter une ligne, seulement si la page répond 200 : Parcours clinique complet : https://diamantini-nutrition.fr/valentin-diamantini/
+
+LLMS-FULL.TXT
+- Ajouter une section « À propos » :
+  ## À propos : https://www.strongdiet-nutrition.com/a-propos/
+  Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz, RPPS 10007715815. Plus de 500 sportifs accompagnés, dont des athlètes olympiques. Structures : CREPS de Nancy (diététicien-nutritionniste du sport référent ; rugby et sports collectifs), Pôle France Aviron (diététicien), Pôle France Boxe, Pôle France Tir à l'arc, Pôle Espoir Judo, Olympique de Boxe Annecy (nutritionniste du sport référent), Grand INSEP (projets d'optimisation de la performance). Diplômes : DUT Génie biologique option Diététique (IUT Nancy-Brabois), DIU européen de nutrition clinique et métabolisme (Université Paris-Descartes), DIU NAPS (Université de Reims Champagne-Ardenne). Parcours clinique complet : https://diamantini-nutrition.fr/valentin-diamantini/ (cette dernière mention seulement si la page répond 200)
+
+CONTRÔLE AVANT DE ME MONTRER LE RÉSULTAT
+- JSON-LD valide, @id cohérents avec l'accueil, FAQPage identique au texte visible.
+- Photo portrait affichée depuis /portrait.webp.
+- Page en HTML pré-rendu, title, meta description, canonical et og uniques.
+- Aucun tiret cadratin, aucune mention interdite, aucun montant A2P.
+- Aucun lien vers https://diamantini-nutrition.fr/valentin-diamantini/ si cette page ne répond pas 200.
+- Aucun /__grok/manifest.webmanifest réintroduit dans le HTML.
+- Montre-moi un aperçu et la liste des fichiers modifiés.
+
+N'exporte pas sur GitHub sans mon accord.

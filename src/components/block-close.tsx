@@ -154,6 +154,14 @@ export function BlockClose() {
             </details>
           ))}
         </div>
+        <div className="mt-10 flex justify-center">
+          <a
+            href="/a-propos/"
+            className="inline-flex h-14 items-center justify-center rounded-pill bg-gold px-8 text-base font-bold text-ink"
+          >
+            À propos
+          </a>
+        </div>
       </div>
     </section>
   );

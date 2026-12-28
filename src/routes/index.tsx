@@ -125,9 +125,10 @@ export const Route = createFileRoute("/")({
               worksFor: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" },
               sameAs: [
                 "https://diamantini-nutrition.fr/",
-                "https://www.instagram.com/strongdiet_nutrition/",
                 "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
                 "https://www.madietenligne.fr/annuaire/valentin-diamantini",
+                "https://www.instagram.com/strongdiet_nutrition/",
+                "https://www.linkedin.com/in/valentin-diamantini/",
               ],
             },
             {

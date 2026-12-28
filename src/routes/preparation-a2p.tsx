@@ -194,6 +194,11 @@ export function PreparationPage() {
                 <strong>La nutrition du haut niveau, accessible à tous.</strong>
               </p>
               <p className="baseline">Pour que tes performances soient à la hauteur de ton engagement.</p>
+              <p style={{ marginTop: "0.85rem", fontSize: "1rem" }}>
+                <a href="/a-propos/" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>
+                  Qui t'accompagne
+                </a>
+              </p>
             </div>
             <div className="accroche-visuel">
               <img src="/trophee-strongdiet.png" alt="Médaille StrongDiet" />

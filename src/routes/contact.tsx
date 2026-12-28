@@ -143,6 +143,11 @@ function ContactPage() {
         <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-ink-fg sm:text-5xl">
           Parlons de ta saison.
         </h1>
+        <p className="mt-4">
+          <a href="/a-propos/" className="font-medium underline underline-offset-4">
+            Qui t'accompagne
+          </a>
+        </p>
         <h2 className="mt-6 font-display text-xl font-semibold tracking-tight text-ink-fg sm:text-2xl">
           Coordonnées du cabinet à Metz
         </h2>

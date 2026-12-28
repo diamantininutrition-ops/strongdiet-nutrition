@@ -37,7 +37,13 @@ export function SiteFooter({ tone = "ink" }: { tone?: "ink" | "paper" }) {
           </p>
           <p>RPPS 10007715815</p>
         </div>
-        <nav className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-x-5 sm:gap-y-2">
+        <nav className="flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:gap-y-2">
+          <a
+            href="/a-propos/"
+            className="inline-flex h-11 items-center justify-center rounded-pill bg-gold px-6 text-sm font-bold text-ink"
+          >
+            À propos
+          </a>
           {links.map((item) => (
             <a key={item.href} href={item.href} className={linkClass}>
               {item.label}
