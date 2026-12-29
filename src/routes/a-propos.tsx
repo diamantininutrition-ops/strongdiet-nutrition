@@ -58,7 +58,8 @@ const graph = {
       mainEntity: { "@id": "https://www.strongdiet-nutrition.com/#valentin" },
       primaryImageOfPage: { "@id": "https://www.strongdiet-nutrition.com/a-propos/#portrait" },
       breadcrumb: { "@id": "https://www.strongdiet-nutrition.com/a-propos/#breadcrumb" },
-      dateModified: updated,
+      dateCreated: "2026-12-28T15:00:00+01:00",
+      dateModified: "2026-12-28T15:00:00+01:00",
     },
     {
       "@type": "Person",
@@ -615,13 +616,14 @@ function AboutPage() {
               <article className="ap-dip-item">
                 <h3>
                   Diplôme interuniversitaire Nutrition et activités physiques et sportives (DIU NAPS)
-                  <span className="ap-badge">En cours</span>
                 </h3>
                 <p>
                   Université de Reims Champagne-Ardenne, UFR STAPS : formation dédiée à la nutrition
                   appliquée à l'activité physique et au sport (métabolisme et dépense énergétique,
                   glucides, lipides et protéines, hydratation du sportif, périodisation nutritionnelle,
-                  troubles digestifs du sportif, nutrition du sportif de haut niveau).
+                  troubles digestifs du sportif, nutrition du sportif de haut niveau). Il fait partie
+                  des formations en nutrition du sport recommandées par la SFNS et reconnues à
+                  l'échelle internationale.
                 </p>
               </article>
               <article className="ap-dip-item">
