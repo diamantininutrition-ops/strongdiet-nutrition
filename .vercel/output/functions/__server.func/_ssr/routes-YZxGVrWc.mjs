@@ -1,7 +1,7 @@
 import { i as __toESM } from "../_runtime.mjs";
 import { J as require_react, S as require_jsx_runtime, b as Link } from "../_libs/@tanstack/react-router+[...].mjs";
-import { a as block2, c as block5, d as cn, i as block1, l as block7, m as BlockClose, n as SiteHeader, o as block3, r as SiteFooter, s as block4, u as site } from "./router-CgCXiI0V.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-B9tMjcai.js
+import { a as block2, c as block5, d as cn, i as block1, l as block7, n as SiteHeader, o as block3, p as BlockClose, r as SiteFooter, s as block4, u as site } from "./router-BTyDl6CZ.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-YZxGVrWc.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function AxisMark({ src, width, height }) {
@@ -379,7 +379,7 @@ function BlockAxis() {
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
 						className: "sr-only",
-						children: "Valentin Diamantini, nutritionniste du sport"
+						children: "Valentin Diamantini, diététicien du sport à Metz"
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
 						className: "mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 pt-14 sm:px-8 sm:pt-16 lg:grid-cols-4 lg:gap-0 lg:px-10 lg:pt-20",

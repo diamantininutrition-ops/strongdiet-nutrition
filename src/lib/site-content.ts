@@ -26,7 +26,7 @@ export const site = {
 export const block1: HeroBlock = {
   id: 1,
   kind: "hero",
-  pretitle: "Nutritionniste du sport à Metz",
+  pretitle: "Diététicien-nutritionniste du sport à Metz",
   line1: "Construis ta stratégie.",
   line2: "Atteins tes objectifs.",
   lede: "Une approche nutritionnelle conçue pour la haute performance et utilisée auprès de combattants professionnels, d’athlètes olympiques et de sportifs de haut niveau. Pensée pour mieux performer, récupérer plus vite et obtenir des résultats à la hauteur de l’engagement.",
@@ -63,9 +63,9 @@ export const block3 = {
   intro: {
     lead: "Je suis Valentin Diamantini, diététicien-nutritionniste du sport.",
     paragraphs: [
-      "Depuis plusieurs années, j’accompagne des sportifs amateurs, compétiteurs et athlètes de haut niveau dans leur préparation nutritionnelle.",
-      "J’ai accompagné plusieurs centaines de sportifs, dont des athlètes olympiques et professionnels, et travaille avec des structures de haut niveau comme le CREPS, l’INSEP et des pôles France en boxe, tir à l’arc et judo. Ces années de terrain ont forgé une expertise technique et scientifique de la nutrition sportive, fondée sur l’analyse, la précision et l’individualisation des stratégies de performance.",
-      "Mon objectif : mettre la rigueur, la précision et les exigences du haut niveau au service de chaque sportif déterminé à progresser.",
+      "Depuis plusieurs années, en diététicien du sport, j’accompagne des sportifs amateurs, compétiteurs et athlètes de haut niveau dans leur préparation nutritionnelle.",
+      "J’ai accompagné plusieurs centaines de sportifs, dont des athlètes olympiques et professionnels, et travaille avec des structures de haut niveau comme le CREPS, l’INSEP et des pôles France en boxe, tir à l’arc et judo. Ces années de terrain ont forgé mon approche de diététicien du sport : une expertise technique et scientifique de la nutrition sportive, fondée sur l’analyse, la précision et l’individualisation des stratégies de performance.",
+      "Mon objectif de diététicien du sport : mettre la rigueur, la précision et les exigences du haut niveau au service de chaque sportif déterminé à progresser.",
     ],
   },
 };

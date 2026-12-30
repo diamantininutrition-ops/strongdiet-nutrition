@@ -1,7 +1,8 @@
 import { S as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
-import { f as faq, n as SiteHeader, p as updated, r as SiteFooter } from "./router-CgCXiI0V.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/a-propos-CIyM57at.js
+import { f as faq, n as SiteHeader, r as SiteFooter } from "./router-BTyDl6CZ.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/a-propos-DZ_p1cA7.js
 var import_jsx_runtime = require_jsx_runtime();
+var updated = "2026-12-28";
 var booking = "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini/booking/motives?specialityId=414&placeId=practice-170936&motiveCategoryIds%5B%5D=468601&pid=practice-170936";
 function AboutPage() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -416,10 +417,7 @@ function AboutPage() {
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", {
 								className: "ap-dip-item",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h3", { children: ["Diplôme interuniversitaire Nutrition et activités physiques et sportives (DIU NAPS)", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-									className: "ap-badge",
-									children: "En cours"
-								})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Université de Reims Champagne-Ardenne, UFR STAPS : formation dédiée à la nutrition appliquée à l'activité physique et au sport (métabolisme et dépense énergétique, glucides, lipides et protéines, hydratation du sportif, périodisation nutritionnelle, troubles digestifs du sportif, nutrition du sportif de haut niveau)." })]
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: "Diplôme interuniversitaire Nutrition et activités physiques et sportives (DIU NAPS)" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { children: "Université de Reims Champagne-Ardenne, UFR STAPS : formation dédiée à la nutrition appliquée à l'activité physique et au sport (métabolisme et dépense énergétique, glucides, lipides et protéines, hydratation du sportif, périodisation nutritionnelle, troubles digestifs du sportif, nutrition du sportif de haut niveau). Il fait partie des formations en nutrition du sport recommandées par la SFNS et reconnues à l'échelle internationale." })]
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", {
 								className: "ap-dip-item",

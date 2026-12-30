@@ -12,7 +12,7 @@ import { BlockWhy } from "@/components/block-why";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
-const title = "Nutritionniste du sport à Metz | STRONGDIET";
+const title = "Diététicien-nutritionniste du sport à Metz | StrongDiet";
 const description =
   "Diététicien-nutritionniste du sport à Metz (Moselle, Grand Est). Consultations individuelles et préparation nutritionnelle A2P. Valentin DIAMANTINI.";
 

@@ -88,6 +88,9 @@ export function applyUniqueOg(html) {
   next = setMeta(next, "property", "og:image", OG_IMAGE);
   next = setMeta(next, "property", "og:locale", "fr_FR");
   next = setMeta(next, "name", "twitter:card", "summary_large_image");
+  if (title && url === "https://www.strongdiet-nutrition.com/") {
+    next = setMeta(next, "name", "twitter:title", title);
+  }
   return next;
 }
 

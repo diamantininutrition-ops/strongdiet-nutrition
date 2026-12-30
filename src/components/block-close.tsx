@@ -125,6 +125,12 @@ export const questions: { q: string; a: ReactNode[] }[] = [
       </>,
     ],
   },
+  {
+    q: "Pourquoi consulter un diététicien du sport à Metz plutôt qu'un coach en nutrition ?",
+    a: [
+      "En France, le titre de diététicien-nutritionniste est une profession de santé réglementée, encadrée par un diplôme d'État et un numéro RPPS (Valentin Diamantini : RPPS 10007715815). Contrairement à un coach en nutrition non diplômé d'État, un diététicien du sport maîtrise la physiologie de l'effort, les contraintes cliniques et l'adaptation précise de ton alimentation selon ta discipline, ta charge d'entraînement et tes objectifs.",
+    ],
+  },
 ];
 
 export function BlockClose() {

@@ -38,7 +38,7 @@ export function BlockAxis() {
   return (
     <section data-block="2" className="relative z-10">
       <div className="bg-snow text-ink-fg">
-        <h2 className="sr-only">Valentin Diamantini, nutritionniste du sport</h2>
+        <h2 className="sr-only">Valentin Diamantini, diététicien du sport à Metz</h2>
         <ul className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-5 pt-14 sm:px-8 sm:pt-16 lg:grid-cols-4 lg:gap-0 lg:px-10 lg:pt-20">
           {block3.proofs.map((item) => (
             <li

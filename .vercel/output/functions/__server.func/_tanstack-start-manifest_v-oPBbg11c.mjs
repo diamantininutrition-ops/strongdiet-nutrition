@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-BVZVauPL.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-oPBbg11c.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/workspace/src/routes/__root.tsx",
@@ -11,37 +11,37 @@ var tsrStartManifest = () => ({ routes: {
 			"/preparation-a2p"
 		],
 		css: ["/assets/index-T22ftnX4.css"],
-		preloads: ["/assets/index-C-6re_t2.js"],
+		preloads: ["/assets/index-DK7At1ym.js"],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-C-6re_t2.js"
+			src: "/assets/index-DK7At1ym.js"
 		} }]
 	},
 	"/": {
 		filePath: "/workspace/src/routes/index.tsx",
 		children: void 0,
-		preloads: ["/assets/routes-BKJT5TxD.js"]
+		preloads: ["/assets/routes-D9k39IlU.js"]
 	},
 	"/a-propos": {
 		filePath: "/workspace/src/routes/a-propos.tsx",
 		children: void 0,
-		preloads: ["/assets/a-propos-Colo90pV.js"]
+		preloads: ["/assets/a-propos-CiMtybW2.js"]
 	},
 	"/confidentialite": {
 		filePath: "/workspace/src/routes/confidentialite.tsx",
 		children: void 0,
-		preloads: ["/assets/confidentialite-cVO1nU9S.js"]
+		preloads: ["/assets/confidentialite-rq7Uc-GP.js"]
 	},
 	"/contact": {
 		filePath: "/workspace/src/routes/contact.tsx",
 		children: void 0,
-		preloads: ["/assets/contact-B82aQdOt.js"]
+		preloads: ["/assets/contact-CpkSQfKy.js"]
 	},
 	"/mentions-legales": {
 		filePath: "/workspace/src/routes/mentions-legales.tsx",
 		children: void 0,
-		preloads: ["/assets/mentions-legales-RlgZdXU8.js"]
+		preloads: ["/assets/mentions-legales-iryqhFLs.js"]
 	}
 } });
 //#endregion

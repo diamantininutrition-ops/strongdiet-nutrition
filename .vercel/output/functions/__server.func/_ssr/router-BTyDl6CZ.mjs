@@ -4,7 +4,7 @@ import { t as TriangleAlert } from "../_libs/lucide-react.mjs";
 import { a as union, i as string, n as number, r as object, t as literal } from "../_libs/zod.mjs";
 import { n as clsx } from "../_libs/class-variance-authority+clsx.mjs";
 import { t as twMerge } from "../_libs/tailwind-merge.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/router-CgCXiI0V.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-BTyDl6CZ.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var __defProp = Object.defineProperty;
@@ -552,6 +552,10 @@ var questions = [
 				" construit un suivi planifié et renforcé, avec des protocoles adaptés au projet sportif, que le sportif conserve après l’accompagnement."
 			] })
 		]
+	},
+	{
+		q: "Pourquoi consulter un diététicien du sport à Metz plutôt qu'un coach en nutrition ?",
+		a: ["En France, le titre de diététicien-nutritionniste est une profession de santé réglementée, encadrée par un diplôme d'État et un numéro RPPS (Valentin Diamantini : RPPS 10007715815). Contrairement à un coach en nutrition non diplômé d'État, un diététicien du sport maîtrise la physiologie de l'effort, les contraintes cliniques et l'adaptation précise de ton alimentation selon ta discipline, ta charge d'entraînement et tes objectifs."]
 	}
 ];
 function BlockClose() {
@@ -621,8 +625,8 @@ function faqEntries() {
 		answer: item.a.map((paragraph) => plain(paragraph).replace(/\s+/g, " ").trim()).join("\n\n")
 	}));
 }
-var $$splitComponentImporter$4 = () => import("./routes-B9tMjcai.mjs");
-var title$2 = "Nutritionniste du sport à Metz | STRONGDIET";
+var $$splitComponentImporter$4 = () => import("./routes-YZxGVrWc.mjs");
+var title$2 = "Diététicien-nutritionniste du sport à Metz | StrongDiet";
 var description$2 = "Diététicien-nutritionniste du sport à Metz (Moselle, Grand Est). Consultations individuelles et préparation nutritionnelle A2P. Valentin DIAMANTINI.";
 var Route$5 = createFileRoute("/")({
 	head: () => ({
@@ -791,7 +795,6 @@ var Route$5 = createFileRoute("/")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$4, "component")
 });
-var updated = "2026-12-28";
 var faq = [
 	{
 		q: "Qui est Valentin DIAMANTINI ?",
@@ -814,7 +817,7 @@ var faq = [
 		a: "Plus de 500 sportifs accompagnés, avec 8 ans d'expérience, des sportifs amateurs aux athlètes olympiques et de haut niveau."
 	}
 ];
-var $$splitComponentImporter$3 = () => import("./a-propos-CIyM57at.mjs");
+var $$splitComponentImporter$3 = () => import("./a-propos-DZ_p1cA7.mjs");
 var title$1 = "À propos de Valentin DIAMANTINI, diététicien du sport | STRONGDIET";
 var description$1 = "Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz : CREPS de Nancy, Grand INSEP, pôles France, athlètes olympiques, diplômes et RPPS.";
 var canonical = "https://www.strongdiet-nutrition.com/a-propos/";
@@ -833,7 +836,8 @@ var graph = {
 			mainEntity: { "@id": "https://www.strongdiet-nutrition.com/#valentin" },
 			primaryImageOfPage: { "@id": "https://www.strongdiet-nutrition.com/a-propos/#portrait" },
 			breadcrumb: { "@id": "https://www.strongdiet-nutrition.com/a-propos/#breadcrumb" },
-			dateModified: updated
+			dateCreated: "2026-12-28T15:00:00+01:00",
+			dateModified: "2026-12-28T15:00:00+01:00"
 		},
 		{
 			"@type": "Person",
@@ -1020,7 +1024,7 @@ var Route$4 = createFileRoute("/a-propos")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$2 = () => import("./confidentialite-DNAysp-f.mjs");
+var $$splitComponentImporter$2 = () => import("./confidentialite-C5nR40pR.mjs");
 var Route$3 = createFileRoute("/confidentialite")({
 	head: () => ({
 		meta: [
@@ -1072,7 +1076,7 @@ var Route$3 = createFileRoute("/confidentialite")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$2, "component")
 });
-var $$splitComponentImporter$1 = () => import("./contact-eUyuYZ7j.mjs");
+var $$splitComponentImporter$1 = () => import("./contact-CkSwlRp3.mjs");
 var Route$2 = createFileRoute("/contact")({
 	head: () => ({
 		meta: [
@@ -1143,7 +1147,7 @@ var Route$2 = createFileRoute("/contact")({
 	}),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./mentions-legales-Cicfnvwi.mjs");
+var $$splitComponentImporter = () => import("./mentions-legales-VktUIRLu.mjs");
 var title = "Mentions légales | STRONGDIET";
 var description = "Mentions légales de StrongDiet, site édité par Valentin DIAMANTINI, diététicien-nutritionniste du sport à Metz.";
 var Route$1 = createFileRoute("/mentions-legales")({
@@ -1214,7 +1218,7 @@ var site = {
 var block1 = {
 	id: 1,
 	kind: "hero",
-	pretitle: "Nutritionniste du sport à Metz",
+	pretitle: "Diététicien-nutritionniste du sport à Metz",
 	line1: "Construis ta stratégie.",
 	line2: "Atteins tes objectifs.",
 	lede: "Une approche nutritionnelle conçue pour la haute performance et utilisée auprès de combattants professionnels, d’athlètes olympiques et de sportifs de haut niveau. Pensée pour mieux performer, récupérer plus vite et obtenir des résultats à la hauteur de l’engagement.",
@@ -1270,9 +1274,9 @@ var block3 = {
 	intro: {
 		lead: "Je suis Valentin Diamantini, diététicien-nutritionniste du sport.",
 		paragraphs: [
-			"Depuis plusieurs années, j’accompagne des sportifs amateurs, compétiteurs et athlètes de haut niveau dans leur préparation nutritionnelle.",
-			"J’ai accompagné plusieurs centaines de sportifs, dont des athlètes olympiques et professionnels, et travaille avec des structures de haut niveau comme le CREPS, l’INSEP et des pôles France en boxe, tir à l’arc et judo. Ces années de terrain ont forgé une expertise technique et scientifique de la nutrition sportive, fondée sur l’analyse, la précision et l’individualisation des stratégies de performance.",
-			"Mon objectif : mettre la rigueur, la précision et les exigences du haut niveau au service de chaque sportif déterminé à progresser."
+			"Depuis plusieurs années, en diététicien du sport, j’accompagne des sportifs amateurs, compétiteurs et athlètes de haut niveau dans leur préparation nutritionnelle.",
+			"J’ai accompagné plusieurs centaines de sportifs, dont des athlètes olympiques et professionnels, et travaille avec des structures de haut niveau comme le CREPS, l’INSEP et des pôles France en boxe, tir à l’arc et judo. Ces années de terrain ont forgé mon approche de diététicien du sport : une expertise technique et scientifique de la nutrition sportive, fondée sur l’analyse, la précision et l’individualisation des stratégies de performance.",
+			"Mon objectif de diététicien du sport : mettre la rigueur, la précision et les exigences du haut niveau au service de chaque sportif déterminé à progresser."
 		]
 	}
 };
@@ -2425,4 +2429,4 @@ function getRouter() {
 	});
 }
 //#endregion
-export { block2 as a, block5 as c, cn as d, faq as f, block1 as i, block7 as l, BlockClose as m, SiteHeader as n, block3 as o, updated as p, SiteFooter as r, block4 as s, router_exports as t, site as u };
+export { block2 as a, block5 as c, cn as d, faq as f, block1 as i, block7 as l, SiteHeader as n, block3 as o, BlockClose as p, SiteFooter as r, block4 as s, router_exports as t, site as u };
